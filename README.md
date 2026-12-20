@@ -1,8 +1,8 @@
 # 2027 设计实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的设计方向的实习岗位（含视觉/交互设计、游戏设计、工业及平面设计岗位），共 151 个，每天自动更新。
+最近 30 天企业官网新发布的设计方向的实习岗位（含视觉/交互设计、游戏设计、工业及平面设计岗位），共 148 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_design_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,7 +50,7 @@
 
 ## 目录
 
-- [视觉/交互设计](#视觉交互设计)（102）
+- [视觉/交互设计](#视觉交互设计)（99）
 - [游戏设计](#游戏设计)（33）
 - [非视觉设计](#非视觉设计)（11）
 - [设计管理](#设计管理)（2）
@@ -159,9 +159,6 @@
 | 美团 | UI与视觉设计实习生 UI & Visual Design Intern | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 小红书 | 直播礼物设计实习生 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163961.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 | 百度 | UI实习生（J107531） | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163737.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 哔哩哔哩 | 视觉设计实习生（TV） | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159509.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 华特迪士尼 | 实习生，市场创意 Intern, Marketing Creative | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159952.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
-| 小红书 | 【实习】体验设计师 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159274.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1) |
 
 ## 游戏设计
 
