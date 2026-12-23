@@ -1,13 +1,193 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1219601,
+      "title": "UI 设计实习生(J12460)",
+      "company": "KEEP",
+      "brand": "KEEP",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BmSSr1e8oJw2YOx5R3zCL50.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://hr.keep.com/intern/detail?jobAdId=ada701f1-492f-432f-8e03-763c2beef64d",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UI设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "统招本科及以上学历，视觉传达、数字媒体、交互设计等相关专业在校生，大三、大四优先",
+      "major_requirement": "统招本科及以上学历，视觉传达、数字媒体、交互设计等相关专业在校生，大三、大四优先",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "视觉设计基础",
+        "审美能力",
+        "Figma、Sketch、MasterGo 等至少一种主流设计工具",
+        "移动端 UI 设计规范",
+        "图标、界面或动效设计能力"
+      ],
+      "posted_at": "2026-12-22T08:11:35",
+      "first_seen_at": "2026-12-22T19:04:05.878603",
+      "last_seen_at": "2026-12-22T20:14:35.217680"
+    },
+    {
+      "id": 1219812,
+      "title": "产品设计实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722078755834235189/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "艺术学"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，人机交互、交互设计、体验设计相关学术背景优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "严谨的逻辑思维能力",
+        "分析场景和用户模型",
+        "形象化的表达能力",
+        "多种设计研究方法",
+        "数据理解和分析能力",
+        "Figma",
+        "Sketch",
+        "PS"
+      ],
+      "posted_at": "2026-12-22T02:57:16.788000",
+      "first_seen_at": "2026-12-22T19:12:42.090862",
+      "last_seen_at": "2026-12-22T19:58:34.082399"
+    },
+    {
+      "id": 1220642,
+      "title": "视觉设计师（J108093）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/451268b1-c86b-4cc7-a171-60d3fcedc31a",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "视觉设计师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "设计相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "审美能力",
+        "视觉表现力",
+        "创意设计能力",
+        "Photoshop、Figma等基础设计软件",
+        "版式设计与视觉表达能力",
+        "AI辅助设计工具",
+        "AIGC工具"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T20:21:01.748749",
+      "last_seen_at": "2026-12-22T20:47:18.791493"
+    },
     {
       "id": 1217932,
       "title": "星路-AI设计实习生",
       "company": "复星财富",
       "brand": "复星财富",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44pI4Y2LGX0w4uUdnowk2YB.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33hdBM2TLJuv17YqiU25s60C.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/fosunwealth/170612#/job/3e424614-7287-4477-ab8b-0526cb559e87",
       "status": "open",
@@ -47,14 +227,14 @@
       ],
       "posted_at": "2026-12-21T07:33:54",
       "first_seen_at": "2026-12-21T19:33:59.333887",
-      "last_seen_at": "2026-12-21T19:35:22.639161"
+      "last_seen_at": "2026-12-22T19:31:56.501033"
     },
     {
       "id": 1218511,
       "title": "特效设计实习生-【快影APP】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -113,14 +293,14 @@
       ],
       "posted_at": "2026-12-21T03:32:48",
       "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-21T20:36:19.878538"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1218986,
       "title": "实习生",
       "company": "中旅数智科技（深圳）有限公司",
       "brand": "中国旅游集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/sErtF2gspHS4eUmD41aIqu4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/epIRjJAUAyypJqt3ahHLi.png",
       "company_tags": [
         "soe"
       ],
@@ -166,14 +346,14 @@
       "skills": [],
       "posted_at": "2026-12-21T01:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:07:20.818627"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218793,
       "title": "视觉设计实习生",
       "company": "珀莱雅",
       "brand": "珀莱雅",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3o9wvQTnJdS1NKwwN40x3fv.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ZNNGv1Z2NHh24yYwt1J3Dgb.png",
       "company_tags": [
         "listed"
       ],
@@ -224,14 +404,14 @@
       ],
       "posted_at": "2026-12-20T22:12:36.084000",
       "first_seen_at": "2026-12-21T20:53:00.858419",
-      "last_seen_at": "2026-12-21T20:54:16.866904"
+      "last_seen_at": "2026-12-22T20:28:56.914179"
     },
     {
       "id": 1216080,
       "title": "多媒体设计实习生",
       "company": "希音",
       "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mYFjz2SZsjp19OI3U1gRcPl.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -293,7 +473,7 @@
       ],
       "posted_at": "2026-12-18T13:05:19",
       "first_seen_at": "2026-12-18T20:36:41.930903",
-      "last_seen_at": "2026-12-21T20:52:49.375637"
+      "last_seen_at": "2026-12-22T20:39:16.560845"
     },
     {
       "id": 1215927,
@@ -346,14 +526,14 @@
       ],
       "posted_at": "2026-12-18T13:05:19",
       "first_seen_at": "2026-12-18T20:12:43.892740",
-      "last_seen_at": "2026-12-21T20:07:01.094210"
+      "last_seen_at": "2026-12-22T20:04:45.438588"
     },
     {
       "id": 1216349,
       "title": "特效设计实习生-【快影】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -411,7 +591,7 @@
       ],
       "posted_at": "2026-12-18T02:47:31",
       "first_seen_at": "2026-12-18T21:00:23.718690",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1214259,
@@ -470,14 +650,14 @@
       ],
       "posted_at": "2026-12-17T09:23:51",
       "first_seen_at": "2026-12-17T19:59:44.449066",
-      "last_seen_at": "2026-12-21T20:09:14.349354"
+      "last_seen_at": "2026-12-22T20:09:09.030314"
     },
     {
       "id": 1214798,
       "title": "AI视觉产品运营实习生",
       "company": "趣丸",
       "brand": "趣丸",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lXBRz3YEXeD2t7rpJ1fua3i.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3nTUXM3rAiMw43YahK27z0i5.png",
       "company_tags": [
         "unicorn"
       ],
@@ -532,7 +712,7 @@
       ],
       "posted_at": "2026-12-17T07:34:06",
       "first_seen_at": "2026-12-17T21:07:26.543413",
-      "last_seen_at": "2026-12-21T21:15:37.936464"
+      "last_seen_at": "2026-12-22T21:07:47.611703"
     },
     {
       "id": 1213427,
@@ -593,14 +773,14 @@
       ],
       "posted_at": "2026-12-17T03:42:39",
       "first_seen_at": "2026-12-17T19:15:36.265134",
-      "last_seen_at": "2026-12-21T19:18:59.509536"
+      "last_seen_at": "2026-12-22T19:17:09.499824"
     },
     {
       "id": 1214201,
       "title": "创意视频设计实习生(J11564)",
       "company": "冰川网络",
       "brand": "冰川网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ORVll1m0o3w1P32Zr1JPCPv.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/37TC2R2h0PYn2SVqgyhearo.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -663,14 +843,14 @@
       ],
       "posted_at": "2026-12-17T02:58:59",
       "first_seen_at": "2026-12-17T19:50:37.005542",
-      "last_seen_at": "2026-12-21T19:57:12.517881"
+      "last_seen_at": "2026-12-22T20:13:19.148415"
     },
     {
       "id": 1214679,
       "title": "视觉设计实习生（D111859）",
       "company": "作业帮",
       "brand": "作业帮",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
       "company_tags": [
         "unicorn"
       ],
@@ -720,7 +900,7 @@
       ],
       "posted_at": "2026-12-17T02:21:54",
       "first_seen_at": "2026-12-17T20:54:21.921653",
-      "last_seen_at": "2026-12-21T20:50:23.562990"
+      "last_seen_at": "2026-12-22T20:44:22.549964"
     },
     {
       "id": 1214633,
@@ -777,14 +957,14 @@
       ],
       "posted_at": "2026-12-17T02:19:29",
       "first_seen_at": "2026-12-17T20:50:40.551032",
-      "last_seen_at": "2026-12-21T20:48:40.174151"
+      "last_seen_at": "2026-12-22T20:48:43.996272"
     },
     {
       "id": 1214004,
       "title": "AI视频创意实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -833,14 +1013,14 @@
       ],
       "posted_at": "2026-12-17T02:19:29",
       "first_seen_at": "2026-12-17T19:41:14.230131",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1213425,
       "title": "营销中心-周边设计师实习生",
       "company": "库洛游戏",
       "brand": "库洛游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48atN51LgNSC1nF92cQ6BLX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vYTec2mGVKP23SFo0AYUM0.png",
       "company_tags": [
         "unicorn"
       ],
@@ -948,7 +1128,7 @@
       ],
       "posted_at": "2026-12-17T00:10:01.117000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1214693,
@@ -1007,14 +1187,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:55:06.774437",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1213250,
       "title": "Student Intern-CAD",
       "company": "西门子",
       "brand": "西门子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3hwpE41Q54OZ2DOukG2bllhu.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4CgkNK4n8r9R35CfP5eJMRT.ico",
       "company_tags": [
         "foreign"
       ],
@@ -1056,14 +1236,14 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:08:25.893374",
-      "last_seen_at": "2026-12-21T19:11:07.065780"
+      "last_seen_at": "2026-12-22T19:09:01.930982"
     },
     {
       "id": 1212396,
       "title": "产品体验实习生-空间体验",
       "company": "沃尔沃汽车",
       "brand": "沃尔沃汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/bq8Eq2hil0i3xYwGV3Yqmto.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gxYj8anabV3t9VG3P8VOT.png",
       "company_tags": [
         "foreign"
       ],
@@ -1117,14 +1297,14 @@
       ],
       "posted_at": "2026-12-16T14:50:11",
       "first_seen_at": "2026-12-16T20:46:21.394623",
-      "last_seen_at": "2026-12-21T21:33:03.396614"
+      "last_seen_at": "2026-12-22T20:36:25.202842"
     },
     {
       "id": 1212397,
       "title": "产品体验实习生-交互",
       "company": "沃尔沃汽车",
       "brand": "沃尔沃汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/bq8Eq2hil0i3xYwGV3Yqmto.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gxYj8anabV3t9VG3P8VOT.png",
       "company_tags": [
         "foreign"
       ],
@@ -1174,7 +1354,7 @@
       ],
       "posted_at": "2026-12-16T14:40:23",
       "first_seen_at": "2026-12-16T20:46:21.394623",
-      "last_seen_at": "2026-12-21T20:42:24.463225"
+      "last_seen_at": "2026-12-22T20:36:25.202842"
     },
     {
       "id": 1211860,
@@ -1227,14 +1407,14 @@
       ],
       "posted_at": "2026-12-16T09:18:16",
       "first_seen_at": "2026-12-16T20:03:27.417661",
-      "last_seen_at": "2026-12-21T20:09:21.088564"
+      "last_seen_at": "2026-12-22T20:09:35.243001"
     },
     {
       "id": 1212333,
       "title": "日常实习-设计实习生-设计部【MJ021053】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1278,14 +1458,14 @@
       ],
       "posted_at": "2026-12-16T08:34:22",
       "first_seen_at": "2026-12-16T20:40:21.089159",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1212470,
       "title": "产品体验设计实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1333,14 +1513,14 @@
       ],
       "posted_at": "2026-12-15T19:33:08",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1212472,
       "title": "游戏体验研究实习生（上海）",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1389,14 +1569,14 @@
       ],
       "posted_at": "2026-12-15T19:32:52",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1210575,
       "title": "游戏3D场景设计师（28届实习）",
       "company": "巨人网络",
       "brand": "巨人网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1avtyV1Il8kJ1610w73FKhQE.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3t7GeUOvYRC2oI7hS3ITwPQ.png",
       "company_tags": [
         "listed"
       ],
@@ -1444,7 +1624,7 @@
       ],
       "posted_at": "2026-12-15T07:26:07",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-21T21:10:35.487209"
+      "last_seen_at": "2026-12-22T21:00:35.757939"
     },
     {
       "id": 1210891,
@@ -1503,14 +1683,14 @@
       ],
       "posted_at": "2026-12-15T07:23:35",
       "first_seen_at": "2026-12-15T22:16:34.239379",
-      "last_seen_at": "2026-12-21T22:27:09.033870"
+      "last_seen_at": "2026-12-22T22:26:29.039437"
     },
     {
       "id": 1210576,
       "title": "游戏UI动效设计师（28届实习）",
       "company": "巨人网络",
       "brand": "巨人网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1avtyV1Il8kJ1610w73FKhQE.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3t7GeUOvYRC2oI7hS3ITwPQ.png",
       "company_tags": [
         "listed"
       ],
@@ -1569,14 +1749,14 @@
       ],
       "posted_at": "2026-12-15T07:23:35",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-21T21:10:35.487209"
+      "last_seen_at": "2026-12-22T21:00:35.757939"
     },
     {
       "id": 1210577,
       "title": "游戏场景原画设计师（28届实习）",
       "company": "巨人网络",
       "brand": "巨人网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1avtyV1Il8kJ1610w73FKhQE.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3t7GeUOvYRC2oI7hS3ITwPQ.png",
       "company_tags": [
         "listed"
       ],
@@ -1627,14 +1807,14 @@
       ],
       "posted_at": "2026-12-15T07:20:49",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-21T21:10:35.487209"
+      "last_seen_at": "2026-12-22T21:00:35.757939"
     },
     {
       "id": 1210578,
       "title": "游戏3D角色设计师（28届实习）",
       "company": "巨人网络",
       "brand": "巨人网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1avtyV1Il8kJ1610w73FKhQE.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3t7GeUOvYRC2oI7hS3ITwPQ.png",
       "company_tags": [
         "listed"
       ],
@@ -1683,14 +1863,14 @@
       ],
       "posted_at": "2026-12-15T07:16:53",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-21T21:10:35.487209"
+      "last_seen_at": "2026-12-22T21:00:35.757939"
     },
     {
       "id": 1210580,
       "title": "游戏3D动作设计师（28届实习）",
       "company": "巨人网络",
       "brand": "巨人网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1avtyV1Il8kJ1610w73FKhQE.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3t7GeUOvYRC2oI7hS3ITwPQ.png",
       "company_tags": [
         "listed"
       ],
@@ -1741,14 +1921,14 @@
       ],
       "posted_at": "2026-12-15T07:10:09",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-21T21:10:35.487209"
+      "last_seen_at": "2026-12-22T21:00:35.757939"
     },
     {
       "id": 1209010,
       "title": "视觉设计师实习生-2027届",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1804,14 +1984,14 @@
       ],
       "posted_at": "2026-12-15T04:46:01.788000",
       "first_seen_at": "2026-12-15T19:21:09.501793",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1209717,
       "title": "AI 全链路设计实习生（网易云音乐）-杭州",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1863,14 +2043,14 @@
       ],
       "posted_at": "2026-12-15T02:05:06",
       "first_seen_at": "2026-12-15T20:08:22.810240",
-      "last_seen_at": "2026-12-21T20:24:23.201100"
+      "last_seen_at": "2026-12-22T20:32:23.633108"
     },
     {
       "id": 1209716,
       "title": "AI 全链路设计实习生（网易云音乐）-北京",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1938,14 +2118,14 @@
       ],
       "posted_at": "2026-12-15T02:05:06",
       "first_seen_at": "2026-12-15T20:08:22.810240",
-      "last_seen_at": "2026-12-21T20:24:23.201100"
+      "last_seen_at": "2026-12-22T20:32:23.633108"
     },
     {
       "id": 1209713,
       "title": "AI 动效设计实习生（网易云音乐）",
       "company": "网易云音乐",
       "brand": "网易云音乐",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1997,14 +2177,14 @@
       ],
       "posted_at": "2026-12-15T02:05:06",
       "first_seen_at": "2026-12-15T20:08:22.810240",
-      "last_seen_at": "2026-12-21T20:24:23.201100"
+      "last_seen_at": "2026-12-22T20:32:23.633108"
     },
     {
       "id": 1209336,
       "title": "冬季实习-产品体验设计师（UX/UI）",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -2061,14 +2241,14 @@
       ],
       "posted_at": "2026-12-15T01:28:32.052000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1209105,
       "title": "冬季实习-产品体验设计师（UX/UI）",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -2125,14 +2305,14 @@
       ],
       "posted_at": "2026-12-15T01:28:32.052000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-21T19:25:02.393385"
+      "last_seen_at": "2026-12-22T19:23:02.636438"
     },
     {
       "id": 1209486,
       "title": "【实习】视觉设计师",
       "company": "自变量机器人",
       "brand": "自变量机器人",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/E7frj4obmUVVXUfb1r8xVn.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1m1JDy3lMROw2rhOxM4BgIcy.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -2184,7 +2364,7 @@
       ],
       "posted_at": "2026-12-14T19:13:10.883000",
       "first_seen_at": "2026-12-15T19:36:00.779996",
-      "last_seen_at": "2026-12-21T19:35:58.357158"
+      "last_seen_at": "2026-12-22T19:35:55.167853"
     },
     {
       "id": 1210198,
@@ -2248,14 +2428,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:49:15.301342",
-      "last_seen_at": "2026-12-21T20:51:04.877156"
+      "last_seen_at": "2026-12-22T21:00:44.859313"
     },
     {
       "id": 1207529,
       "title": "数字模型岗",
       "company": "吉利汽车集团",
       "brand": "吉利汽车集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ujriL1zTsnw22AOGF1AKfIt.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/21d3155c-becc-4d53-81b3-0bcb09e2d0c6",
       "status": "open",
@@ -2302,7 +2482,7 @@
       ],
       "posted_at": "2026-12-14T10:43:44",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-21T20:54:57.970123"
+      "last_seen_at": "2026-12-22T20:48:45.613172"
     },
     {
       "id": 1206891,
@@ -2359,14 +2539,14 @@
       ],
       "posted_at": "2026-12-14T10:43:44",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-21T19:17:05.453722"
+      "last_seen_at": "2026-12-22T19:17:29.464226"
     },
     {
       "id": 1207534,
       "title": "海外色彩纹理实习生",
       "company": "吉利控股集团",
       "brand": "吉利控股集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ujriL1zTsnw22AOGF1AKfIt.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/2ed79f9e-fdc6-4ff7-b403-599df660be00",
       "status": "open",
@@ -2406,14 +2586,14 @@
       "skills": [],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-21T20:54:57.970123"
+      "last_seen_at": "2026-12-22T20:48:45.613172"
     },
     {
       "id": 1207531,
       "title": "海外造型管理实习生",
       "company": "吉利汽车集团",
       "brand": "吉利汽车集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ujriL1zTsnw22AOGF1AKfIt.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/0e6c546c-9688-4b2a-a476-f1549057cadc",
       "status": "open",
@@ -2465,7 +2645,7 @@
       ],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-21T20:54:57.970123"
+      "last_seen_at": "2026-12-22T20:48:45.613172"
     },
     {
       "id": 1206896,
@@ -2514,7 +2694,7 @@
       "skills": [],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-21T19:17:05.453722"
+      "last_seen_at": "2026-12-22T19:17:29.464226"
     },
     {
       "id": 1206893,
@@ -2575,14 +2755,14 @@
       ],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-21T19:17:05.453722"
+      "last_seen_at": "2026-12-22T19:17:29.464226"
     },
     {
       "id": 1208034,
       "title": "陈列实习生",
       "company": "喜茶",
       "brand": "喜茶",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ulkSr2C6RDr3KTlkl1xUPNI.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3sfqJn18Ncng10NeGwj1ufL.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2650,7 +2830,7 @@
       ],
       "posted_at": "2026-12-14T06:22:46",
       "first_seen_at": "2026-12-14T21:19:32.754689",
-      "last_seen_at": "2026-12-21T21:32:04.211582"
+      "last_seen_at": "2026-12-22T21:32:03.608430"
     },
     {
       "id": 1206931,
@@ -2711,7 +2891,7 @@
       ],
       "posted_at": "2026-12-14T01:30:55.535000",
       "first_seen_at": "2026-12-14T19:30:59.102219",
-      "last_seen_at": "2026-12-21T19:25:03.337049"
+      "last_seen_at": "2026-12-22T19:40:54.097054"
     },
     {
       "id": 1206932,
@@ -2778,14 +2958,14 @@
       ],
       "posted_at": "2026-12-14T01:27:22.215000",
       "first_seen_at": "2026-12-14T19:30:59.102219",
-      "last_seen_at": "2026-12-21T19:25:03.337049"
+      "last_seen_at": "2026-12-22T19:40:54.097054"
     },
     {
       "id": 1207263,
       "title": "活动支持实习生（设计方向）-【游戏事业部】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2833,14 +3013,14 @@
       ],
       "posted_at": "2026-12-14T00:51:13",
       "first_seen_at": "2026-12-14T20:07:13.714124",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1207586,
       "title": "文化实习生",
       "company": "顺丰",
       "brand": "顺丰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -2883,7 +3063,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:50:39.100640",
-      "last_seen_at": "2026-12-21T20:51:04.048827"
+      "last_seen_at": "2026-12-22T21:10:24.307067"
     },
     {
       "id": 1204466,
@@ -2933,14 +3113,14 @@
       ],
       "posted_at": "2026-12-11T09:40:51",
       "first_seen_at": "2026-12-11T19:46:36.316104",
-      "last_seen_at": "2026-12-21T19:23:54.944903"
+      "last_seen_at": "2026-12-22T19:22:28.379288"
     },
     {
       "id": 1205568,
       "title": "视觉设计实习生（D111778）",
       "company": "作业帮",
       "brand": "作业帮",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2990,14 +3170,14 @@
       ],
       "posted_at": "2026-12-11T06:04:10",
       "first_seen_at": "2026-12-11T21:54:57.209657",
-      "last_seen_at": "2026-12-21T20:50:23.562990"
+      "last_seen_at": "2026-12-22T20:44:22.549964"
     },
     {
       "id": 1205004,
       "title": "日常实习-设计实习生-设计部【MJ021020】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -3037,14 +3217,14 @@
       ],
       "posted_at": "2026-12-11T03:45:41",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1204537,
       "title": "空间运营CoE-绘图实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -3100,7 +3280,7 @@
       ],
       "posted_at": "2026-12-11T02:52:45",
       "first_seen_at": "2026-12-11T19:52:52.162600",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1203969,
@@ -3160,7 +3340,7 @@
       ],
       "posted_at": "2026-12-10T22:55:58.950000",
       "first_seen_at": "2026-12-11T19:04:10.688174",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1206554,
@@ -3219,7 +3399,7 @@
       ],
       "posted_at": "2026-12-10T20:23:12.976000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1202759,
@@ -3280,7 +3460,7 @@
       ],
       "posted_at": "2026-12-10T08:43:55.970707",
       "first_seen_at": "2026-12-10T21:06:57.882951",
-      "last_seen_at": "2026-12-21T20:56:23.679658"
+      "last_seen_at": "2026-12-22T20:58:23.330726"
     },
     {
       "id": 1201832,
@@ -3339,7 +3519,7 @@
       ],
       "posted_at": "2026-12-10T03:32:05.407000",
       "first_seen_at": "2026-12-10T19:22:53.461304",
-      "last_seen_at": "2026-12-21T19:25:03.337049"
+      "last_seen_at": "2026-12-22T19:40:54.097054"
     },
     {
       "id": 1201833,
@@ -3390,14 +3570,14 @@
       ],
       "posted_at": "2026-12-10T03:29:04.689000",
       "first_seen_at": "2026-12-10T19:22:53.461304",
-      "last_seen_at": "2026-12-21T19:25:03.337049"
+      "last_seen_at": "2026-12-22T19:40:54.097054"
     },
     {
       "id": 1203511,
       "title": "实习生-视觉设计实习生",
       "company": "阅文集团",
       "brand": "阅文集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jAPA1mgkqH1B1gKr120fyL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BLPgz1GsFXV13p6rv2r8g17.png",
       "company_tags": [
         "listed"
       ],
@@ -3447,14 +3627,14 @@
       ],
       "posted_at": "2026-12-10T02:34:37",
       "first_seen_at": "2026-12-11T10:04:04.215487",
-      "last_seen_at": "2026-12-21T22:33:22.757651"
+      "last_seen_at": "2026-12-22T22:32:47.712559"
     },
     {
       "id": 1202496,
       "title": "品牌市场中心设计实习生-【快手国际化】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -3515,7 +3695,7 @@
       ],
       "posted_at": "2026-12-10T01:16:54",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1201617,
@@ -3573,7 +3753,7 @@
       ],
       "posted_at": "2026-12-10T00:23:27.741000",
       "first_seen_at": "2026-12-10T19:04:28.563397",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1201630,
@@ -3637,14 +3817,14 @@
       ],
       "posted_at": "2026-12-09T19:02:34.088000",
       "first_seen_at": "2026-12-10T19:04:28.563397",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1209341,
       "title": "冬季实习-交互设计实习生",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -3699,14 +3879,14 @@
       ],
       "posted_at": "2026-12-09T18:23:28.092000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1209113,
       "title": "冬季实习-交互设计实习生",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -3758,14 +3938,14 @@
       ],
       "posted_at": "2026-12-09T18:23:28.092000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-21T19:25:02.393385"
+      "last_seen_at": "2026-12-22T19:23:02.636438"
     },
     {
       "id": 1201139,
       "title": "平面设计实习生(J12362)",
       "company": "易点天下",
       "brand": "易点天下",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3MqqXr4wfELd24OWZG1XMaV1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3y1Zlw1YHZtR3PO9i032a8Mo.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3815,14 +3995,14 @@
       ],
       "posted_at": "2026-12-09T03:05:14",
       "first_seen_at": "2026-12-09T21:28:50.967983",
-      "last_seen_at": "2026-12-21T20:51:28.638920"
+      "last_seen_at": "2026-12-22T21:05:32.534926"
     },
     {
       "id": 1198572,
       "title": "广告设计实习生",
       "company": "趣丸",
       "brand": "趣丸",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lXBRz3YEXeD2t7rpJ1fua3i.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3nTUXM3rAiMw43YahK27z0i5.png",
       "company_tags": [
         "unicorn"
       ],
@@ -3878,7 +4058,7 @@
       ],
       "posted_at": "2026-12-08T09:14:53",
       "first_seen_at": "2026-12-08T21:10:59.308883",
-      "last_seen_at": "2026-12-21T21:15:37.936464"
+      "last_seen_at": "2026-12-22T21:07:47.611703"
     },
     {
       "id": 1196611,
@@ -3934,72 +4114,14 @@
       ],
       "posted_at": "2026-12-08T04:03:46",
       "first_seen_at": "2026-12-08T19:13:52.610376",
-      "last_seen_at": "2026-12-21T20:40:23.235877"
-    },
-    {
-      "id": 1198546,
-      "title": "视觉设计实习生（Energy工作室）北京",
-      "company": "网易云音乐",
-      "brand": "网易云音乐",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80379",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "视觉设计师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "美术学类",
-        "设计学类",
-        "视觉传达设计"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "美术、设计等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各种设计常用及AI软件",
-        "photoshop",
-        "illustrator"
-      ],
-      "posted_at": "2026-12-07T23:32:47",
-      "first_seen_at": "2026-12-08T21:09:58.582119",
-      "last_seen_at": "2026-12-21T19:11:07.831970"
+      "last_seen_at": "2026-12-22T20:54:23.558689"
     },
     {
       "id": 1197014,
       "title": "AI用户体验设计师",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4057,14 +4179,14 @@
       ],
       "posted_at": "2026-12-07T18:32:44.853000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1194631,
       "title": "人力资源实习生-新媒体方向",
       "company": "欣旺达",
       "brand": "欣旺达",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/WHaaN3ln68c4EAvwc4rIqXm.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -4117,14 +4239,14 @@
       ],
       "posted_at": "2026-12-07T09:27:52",
       "first_seen_at": "2026-12-07T19:26:09.773744",
-      "last_seen_at": "2026-12-21T22:08:27.394295"
+      "last_seen_at": "2026-12-22T22:06:27.638229"
     },
     {
       "id": 1194997,
       "title": "电商运营设计实习生（D111730 ）",
       "company": "作业帮",
       "brand": "作业帮",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
       "company_tags": [
         "unicorn"
       ],
@@ -4180,7 +4302,7 @@
       ],
       "posted_at": "2026-12-07T09:03:16",
       "first_seen_at": "2026-12-07T19:42:59.142916",
-      "last_seen_at": "2026-12-21T20:50:23.562990"
+      "last_seen_at": "2026-12-22T20:44:22.549964"
     },
     {
       "id": 1197323,
@@ -4229,14 +4351,14 @@
       ],
       "posted_at": "2026-12-07T06:45:16",
       "first_seen_at": "2026-12-08T19:45:33.809530",
-      "last_seen_at": "2026-12-21T20:07:01.094210"
+      "last_seen_at": "2026-12-22T20:04:45.438588"
     },
     {
       "id": 1195624,
       "title": "AI换衣实习生",
       "company": "希音",
       "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mYFjz2SZsjp19OI3U1gRcPl.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4286,14 +4408,14 @@
       ],
       "posted_at": "2026-12-07T06:45:16",
       "first_seen_at": "2026-12-07T20:40:52.922225",
-      "last_seen_at": "2026-12-21T20:52:49.375637"
+      "last_seen_at": "2026-12-22T20:39:16.560845"
     },
     {
       "id": 1194825,
       "title": "Art 实习生（品牌视觉方向）",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -4344,14 +4466,14 @@
       ],
       "posted_at": "2026-12-07T01:10:03.480000",
       "first_seen_at": "2026-12-07T19:31:52.419995",
-      "last_seen_at": "2026-12-21T19:23:06.289709"
+      "last_seen_at": "2026-12-22T19:21:11.305789"
     },
     {
       "id": 1194743,
       "title": "用户研究实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4410,14 +4532,14 @@
       ],
       "posted_at": "2026-12-06T18:43:23.727000",
       "first_seen_at": "2026-12-07T19:29:24.385280",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1192617,
       "title": "怪物原画实习生（明日方舟：终末地）",
       "company": "鹰角网络",
       "brand": "鹰角网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4oWO3DrQ5ONM8XIFew1wI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Csycp49iUBv47J6gM1TkDC9.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325#/job/6f1db010-e44f-48a3-9033-1ae29563b863",
       "status": "open",
@@ -4467,14 +4589,14 @@
       ],
       "posted_at": "2026-12-04T06:33:25",
       "first_seen_at": "2026-12-04T20:19:40.518042",
-      "last_seen_at": "2026-12-21T19:49:41.368117"
+      "last_seen_at": "2026-12-22T19:47:34.898634"
     },
     {
       "id": 1193361,
       "title": "视觉设计师",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -4523,73 +4645,11 @@
       "last_seen_at": "2026-12-08T16:16:31.147020"
     },
     {
-      "id": 1191831,
-      "title": "平面设计实习生 - 人力与管理部",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7715338349363824949/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "平面设计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "美术学类",
-        "设计学类",
-        "视觉传达设计"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、本科及以上学历在读，美术、设计相关专业优先；",
-      "major_requirement": "美术、设计相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Photoshop",
-        "Figma",
-        "After Effects",
-        "Illustrator",
-        "AI工具",
-        "主流AIGC设计工具",
-        "设计理论知识"
-      ],
-      "posted_at": "2026-12-03T22:53:40.959000",
-      "first_seen_at": "2026-12-04T19:07:13.533825",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
-    },
-    {
       "id": 1190247,
       "title": "视觉平面设计实习生-【商业化】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -4648,14 +4708,14 @@
       ],
       "posted_at": "2026-12-03T04:09:37",
       "first_seen_at": "2026-12-03T18:43:02.105825",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1191488,
       "title": "工业设计实习生",
       "company": "皖仪科技",
       "brand": "皖仪科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Ashti2TKZCs3qklV1AWn5P.png",
       "company_tags": [
         "listed"
       ],
@@ -4705,14 +4765,14 @@
       ],
       "posted_at": "2026-12-03T03:19:35",
       "first_seen_at": "2026-12-03T19:56:43.918044",
-      "last_seen_at": "2026-12-21T22:22:51.143229"
+      "last_seen_at": "2026-12-22T22:22:36.446350"
     },
     {
       "id": 1189730,
       "title": "素材处理实习生",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -4814,14 +4874,14 @@
       ],
       "posted_at": "2026-12-03T01:22:49.704912",
       "first_seen_at": "2026-12-03T18:44:47.256597",
-      "last_seen_at": "2026-12-21T21:58:36.639852"
+      "last_seen_at": "2026-12-22T21:59:33.351200"
     },
     {
       "id": 1187415,
       "title": "AI全链路设计师实习生（社交娱乐、游戏方向）",
       "company": "网易云音乐",
       "brand": "网易云音乐",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4886,14 +4946,14 @@
       ],
       "posted_at": "2026-12-03T01:19:36",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-21T19:11:07.831970"
+      "last_seen_at": "2026-12-22T20:48:58.991683"
     },
     {
       "id": 1187417,
       "title": "AI动效设计实习生",
       "company": "网易云音乐",
       "brand": "网易云音乐",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4942,14 +5002,14 @@
       ],
       "posted_at": "2026-12-03T01:19:13",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-21T19:11:07.831970"
+      "last_seen_at": "2026-12-22T20:48:58.991683"
     },
     {
       "id": 1187423,
       "title": "AI全链路设计实习生（网易云音乐）",
       "company": "网易云音乐",
       "brand": "网易云音乐",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5017,14 +5077,78 @@
       ],
       "posted_at": "2026-12-03T00:47:18",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-21T19:11:07.831970"
+      "last_seen_at": "2026-12-22T20:48:58.991683"
+    },
+    {
+      "id": 1187426,
+      "title": "AI全链路设计实习生（网易云音乐）",
+      "company": "网易云音乐",
+      "brand": "网易云音乐",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80274",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "UX/交互设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "设计学类",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": "27届&28届毕业（最低实习时长 4 个月）",
+      "major_requirement": "设计、数字媒体等相关背景优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "0-3年",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "排版、色彩、布局、视觉层级",
+        "AI 完成设计、编程或产品制作",
+        "ChatGPT、Claude、Gemini、DeepSeek 等至少一种通用 AI 工具",
+        "Figma Make、Pencil、Paper、v0、Open Design、Claude Design",
+        "Image 2.6、Nano Banana、Seedream、Midjourney",
+        "Seedance 2.5",
+        "Codex、Claude Code"
+      ],
+      "posted_at": "2026-12-03T00:43:03",
+      "first_seen_at": "2026-12-03T17:34:51.271697",
+      "last_seen_at": "2026-12-22T20:48:58.991683"
     },
     {
       "id": 1189211,
       "title": "美团体验研究实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -5078,14 +5202,14 @@
       ],
       "posted_at": "2026-12-02T22:32:13",
       "first_seen_at": "2026-12-03T18:07:54.050880",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1186484,
       "title": "spine动画设计实习生(J13742)",
       "company": "点点互动",
       "brand": "点点互动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Gk2rxa3DGT1n8bcLtklc3.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kX5x51MRPc91d9hAU3MqmQm.png",
       "company_tags": [
         "unicorn"
       ],
@@ -5133,69 +5257,7 @@
       ],
       "posted_at": "2026-12-02T11:29:11",
       "first_seen_at": "2026-12-03T16:49:35.038737",
-      "last_seen_at": "2026-12-21T20:13:22.694647"
-    },
-    {
-      "id": 1189502,
-      "title": "日常实习-设计实习生-网约车平台公司【MJ020955】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/a9fbfe89-0223-40a9-8e72-df839a082870",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "视觉设计师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "设计学类",
-        "视觉传达设计"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "设计相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "PS",
-        "Illustrator",
-        "sketch",
-        "gif 动效设计",
-        "AI生图工具",
-        "美术功底",
-        "审美能力"
-      ],
-      "posted_at": "2026-12-02T08:51:54",
-      "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:28:42.936980"
     },
     {
       "id": 1190274,
@@ -5247,14 +5309,14 @@
       ],
       "posted_at": "2026-12-02T02:21:29",
       "first_seen_at": "2026-12-03T18:45:48.742270",
-      "last_seen_at": "2026-12-21T20:43:46.824550"
+      "last_seen_at": "2026-12-22T20:43:02.892363"
     },
     {
       "id": 1185434,
       "title": "在研项目-3D特效实习生",
       "company": "库洛游戏",
       "brand": "库洛游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48atN51LgNSC1nF92cQ6BLX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vYTec2mGVKP23SFo0AYUM0.png",
       "company_tags": [
         "unicorn"
       ],
@@ -5366,14 +5428,14 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T18:13:51.769143",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1191583,
       "title": "实习生-衍生品原画师",
       "company": "阅文集团",
       "brand": "阅文集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jAPA1mgkqH1B1gKr120fyL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BLPgz1GsFXV13p6rv2r8g17.png",
       "company_tags": [
         "listed"
       ],
@@ -5425,7 +5487,7 @@
       ],
       "posted_at": "2026-12-01T06:30:51",
       "first_seen_at": "2026-12-03T20:08:25.744157",
-      "last_seen_at": "2026-12-21T22:33:22.757651"
+      "last_seen_at": "2026-12-22T22:32:47.712559"
     },
     {
       "id": 1186432,
@@ -5481,7 +5543,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:47:45.980463",
-      "last_seen_at": "2026-12-21T19:29:17.976473"
+      "last_seen_at": "2026-12-22T19:29:18.922309"
     },
     {
       "id": 1185806,
@@ -5536,14 +5598,14 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1183044,
       "title": "视觉设计实习生（D111604）",
       "company": "作业帮",
       "brand": "作业帮",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
       "company_tags": [
         "unicorn"
       ],
@@ -5594,14 +5656,14 @@
       ],
       "posted_at": "2026-11-30T10:04:06",
       "first_seen_at": "2026-11-30T21:29:27.823785",
-      "last_seen_at": "2026-12-21T20:50:23.562990"
+      "last_seen_at": "2026-12-22T20:44:22.549964"
     },
     {
       "id": 1183694,
       "title": "视频实习生(J12353)",
       "company": "易点天下",
       "brand": "易点天下",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3MqqXr4wfELd24OWZG1XMaV1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3y1Zlw1YHZtR3PO9i032a8Mo.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5650,14 +5712,14 @@
       ],
       "posted_at": "2026-11-30T10:00:33",
       "first_seen_at": "2026-11-30T23:04:52.393633",
-      "last_seen_at": "2026-12-21T20:51:28.638920"
+      "last_seen_at": "2026-12-22T21:05:32.534926"
     },
     {
       "id": 1183196,
       "title": "AI 实习生（游戏宣发设计 & AI 产品方向）",
       "company": "心动网络",
       "brand": "心动网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Af8p84bKSN62eQabu4r6FEa.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kCPHu29bQvg1N8mvq2QPYBa.png",
       "company_tags": [
         "listed"
       ],
@@ -5704,14 +5766,14 @@
       ],
       "posted_at": "2026-11-30T08:21:39.515000",
       "first_seen_at": "2026-11-30T21:39:05.107757",
-      "last_seen_at": "2026-12-21T19:36:01.219645"
+      "last_seen_at": "2026-12-22T19:35:58.113414"
     },
     {
       "id": 1183117,
       "title": "声音设计实习生",
       "company": "莉莉丝",
       "brand": "莉莉丝",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fGSXLcUAcv6zCfUvH9Km.png",
       "company_tags": [
         "unicorn"
       ],
@@ -5758,14 +5820,14 @@
       ],
       "posted_at": "2026-11-30T07:10:34.486000",
       "first_seen_at": "2026-11-30T21:33:38.625334",
-      "last_seen_at": "2026-12-21T19:21:05.535126"
+      "last_seen_at": "2026-12-22T19:19:36.813553"
     },
     {
       "id": 1180946,
       "title": "用户体验设计师实习生（J107676）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -5819,14 +5881,14 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:03:51.167424",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1180145,
       "title": "美工设计实习生自招",
       "company": "北京上为咨询有限公司",
       "brand": "北京上为咨询",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mx5ST1TWwXB2DraWC124som.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/hFlsl28ynuP1kaMkj1qUeTj.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229366349846024197",
       "status": "open",
@@ -5874,7 +5936,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1179339,
@@ -5935,7 +5997,7 @@
       ],
       "posted_at": "2026-11-27T09:35:19",
       "first_seen_at": "2026-11-27T23:10:10.121365",
-      "last_seen_at": "2026-12-21T19:49:40.052450"
+      "last_seen_at": "2026-12-22T20:05:43.080269"
     },
     {
       "id": 1182193,
@@ -5995,77 +6057,14 @@
       ],
       "posted_at": "2026-11-27T03:24:08.491000",
       "first_seen_at": "2026-11-30T20:30:21.528947",
-      "last_seen_at": "2026-12-21T19:25:17.685987"
-    },
-    {
-      "id": 1174577,
-      "title": "UI 设计实习生",
-      "company": "卓驭科技",
-      "brand": "卓驭科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4s9HWl2lYRJ042Ifcu28dAp1.ico",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://we.zyt.com/intern/detail?jobAdId=709443b8-2b24-4d1c-8da6-0590378056f3",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "UI设计师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "工业设计",
-        "设计学类",
-        "视觉传达设计"
-      ],
-      "graduation_requirement": "本科及以上学历在校学生（28届优先）",
-      "major_requirement": "设计方向（视觉传达、交互设计、工业设计）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "视觉设计能力与审美意识",
-        "Figma",
-        "MasterGo",
-        "Sketch",
-        "组件、样式及规范的基本使用方式",
-        "通过AI 完成设计案例的流程经验"
-      ],
-      "posted_at": "2026-11-26T12:26:09",
-      "first_seen_at": "2026-11-26T19:34:28.043445",
-      "last_seen_at": "2026-12-21T22:40:23.000388"
+      "last_seen_at": "2026-12-22T19:41:06.901768"
     },
     {
       "id": 1175653,
       "title": "体验设计实习生(零售课堂方向)",
       "company": "拓竹科技",
       "brand": "拓竹科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2vy7Xj3juNUu3XfMrS2BK0x2.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6113,14 +6112,14 @@
       ],
       "posted_at": "2026-11-26T10:10:32.593000",
       "first_seen_at": "2026-11-26T21:12:50.359834",
-      "last_seen_at": "2026-12-21T19:06:00.470803"
+      "last_seen_at": "2026-12-22T19:04:12.370724"
     },
     {
       "id": 1175649,
       "title": "体验设计实习生(零售课堂方向)",
       "company": "拓竹",
       "brand": "拓竹",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2vy7Xj3juNUu3XfMrS2BK0x2.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6168,58 +6167,7 @@
       ],
       "posted_at": "2026-11-26T10:10:32.593000",
       "first_seen_at": "2026-11-26T21:12:40.106813",
-      "last_seen_at": "2026-12-21T19:05:48.053897"
-    },
-    {
-      "id": 1175770,
-      "title": "UX/UI设计实习生",
-      "company": "韶音",
-      "brand": "韶音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1tTwbC1Fwoov45cWCCTbTIr.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/aftershokzhr/36940#/job/afcc13dd-aedd-4b4d-ab9d-d5f2ea1550e2",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "UX/交互设计师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "工业设计",
-        "计算机类",
-        "视觉传达设计",
-        "产品设计"
-      ],
-      "graduation_requirement": "工业设计、产品设计、视觉传达、人机交互、数字媒体、计算机等相关专业本科生/研究生在读。",
-      "major_requirement": "工业设计、产品设计、视觉传达、人机交互、数字媒体、计算机等相关专业本科生/研究生在读。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Figma、MasterGo等设计工具中的一种",
-        "视觉基础",
-        "排版、色彩、字体及细节的审美"
-      ],
-      "posted_at": "2026-11-26T09:34:13",
-      "first_seen_at": "2026-11-26T21:31:30.962352",
-      "last_seen_at": "2026-12-21T21:20:18.969288"
+      "last_seen_at": "2026-12-22T19:03:58.399609"
     },
     {
       "id": 1175574,
@@ -6276,14 +6224,14 @@
       ],
       "posted_at": "2026-11-26T08:24:50.044000",
       "first_seen_at": "2026-11-26T21:06:14.286911",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1172628,
       "title": "内容制作实习生-北京",
       "company": "特斯拉",
       "brand": "特斯拉",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
       "company_tags": [
         "foreign"
       ],
@@ -6329,7 +6277,7 @@
       ],
       "posted_at": "2026-11-25T18:42:31",
       "first_seen_at": "2026-11-25T21:09:38.565800",
-      "last_seen_at": "2026-12-21T20:45:38.068142"
+      "last_seen_at": "2026-12-22T20:39:38.772178"
     },
     {
       "id": 1173016,
@@ -6381,14 +6329,14 @@
       ],
       "posted_at": "2026-11-25T17:20:51",
       "first_seen_at": "2026-11-25T21:37:51.056369",
-      "last_seen_at": "2026-12-21T21:20:50.615889"
+      "last_seen_at": "2026-12-22T21:15:00.639639"
     },
     {
       "id": 1173251,
       "title": "原画实习生(J13686)",
       "company": "点点互动",
       "brand": "点点互动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Gk2rxa3DGT1n8bcLtklc3.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kX5x51MRPc91d9hAU3MqmQm.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6438,14 +6386,14 @@
       ],
       "posted_at": "2026-11-25T15:32:07",
       "first_seen_at": "2026-11-25T22:23:12.441174",
-      "last_seen_at": "2026-12-21T20:13:22.694647"
+      "last_seen_at": "2026-12-22T20:28:42.936980"
     },
     {
       "id": 1172908,
-      "title": "音频实习生——Rc:F",
+      "title": "音频实习生——逆向坍塌：F",
       "company": "散爆网络",
       "brand": "散爆网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1trW2c2PvEp64r8rUPmInAo.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/381Noc3b3MzA2Chrr92vwpbI.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/micateam/142158#/job/053de63f-250c-4feb-8b47-e745d906cd14",
       "status": "open",
@@ -6484,7 +6432,7 @@
       ],
       "posted_at": "2026-11-25T14:56:19",
       "first_seen_at": "2026-11-25T21:32:18.650884",
-      "last_seen_at": "2026-12-21T20:10:18.791757"
+      "last_seen_at": "2026-12-22T21:26:15.218064"
     },
     {
       "id": 1172482,
@@ -6542,14 +6490,14 @@
       ],
       "posted_at": "2026-11-25T09:13:07.138000",
       "first_seen_at": "2026-11-25T20:58:18.110504",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1172772,
       "title": "产品 UI 设计师（实习生）",
       "company": "度小满金融",
       "brand": "度小满金融",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SJSOc1148Vl2dN64KTJg30.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cgkkQsBjnK3foYE07erwD.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6598,14 +6546,14 @@
       ],
       "posted_at": "2026-11-25T08:57:26.209000",
       "first_seen_at": "2026-11-25T21:28:26.311247",
-      "last_seen_at": "2026-12-21T19:07:00.123382"
+      "last_seen_at": "2026-12-22T19:04:55.272345"
     },
     {
       "id": 1172773,
       "title": "创意设计师（实习生）",
       "company": "度小满金融",
       "brand": "度小满金融",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SJSOc1148Vl2dN64KTJg30.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cgkkQsBjnK3foYE07erwD.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6660,14 +6608,14 @@
       ],
       "posted_at": "2026-11-25T08:23:17.609000",
       "first_seen_at": "2026-11-25T21:28:26.311247",
-      "last_seen_at": "2026-12-21T19:07:00.123382"
+      "last_seen_at": "2026-12-22T19:04:55.272345"
     },
     {
       "id": 1172774,
       "title": "营销和品牌设计师（实习生）",
       "company": "度小满金融",
       "brand": "度小满金融",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SJSOc1148Vl2dN64KTJg30.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cgkkQsBjnK3foYE07erwD.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6715,14 +6663,14 @@
       ],
       "posted_at": "2026-11-25T07:40:01.962000",
       "first_seen_at": "2026-11-25T21:28:26.311247",
-      "last_seen_at": "2026-12-21T19:07:00.123382"
+      "last_seen_at": "2026-12-22T19:04:55.272345"
     },
     {
       "id": 1172945,
       "title": "UE特效实习生-北京-2027Campus-秋招",
       "company": "英雄游戏",
       "brand": "英雄游戏",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2uySdm325eK9dCCzg3N6XXO.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -6773,14 +6721,14 @@
       ],
       "posted_at": "2026-11-25T02:53:43.146000",
       "first_seen_at": "2026-11-25T21:34:34.064314",
-      "last_seen_at": "2026-12-21T19:13:24.630409"
+      "last_seen_at": "2026-12-22T19:11:26.724827"
     },
     {
       "id": 1172946,
       "title": "游戏动作实习生-北京-2027Campus-秋招",
       "company": "英雄游戏",
       "brand": "英雄游戏",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2uySdm325eK9dCCzg3N6XXO.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -6831,14 +6779,14 @@
       ],
       "posted_at": "2026-11-25T02:45:59.065000",
       "first_seen_at": "2026-11-25T21:34:34.064314",
-      "last_seen_at": "2026-12-21T19:13:24.630409"
+      "last_seen_at": "2026-12-22T19:11:26.724827"
     },
     {
       "id": 1172947,
       "title": "概念设计实习生-北京-2027Campus-秋招",
       "company": "英雄游戏",
       "brand": "英雄游戏",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2uySdm325eK9dCCzg3N6XXO.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -6889,7 +6837,7 @@
       ],
       "posted_at": "2026-11-25T02:39:53.600000",
       "first_seen_at": "2026-11-25T21:34:34.064314",
-      "last_seen_at": "2026-12-21T19:13:24.630409"
+      "last_seen_at": "2026-12-22T19:11:26.724827"
     },
     {
       "id": 1170978,
@@ -6954,14 +6902,14 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:07:39.543280",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1167597,
       "title": "设计部（14）设计实习生【MJ020879】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -7009,14 +6957,14 @@
       ],
       "posted_at": "2026-11-24T19:04:36",
       "first_seen_at": "2026-11-24T19:15:48.832897",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1167786,
       "title": "商场平面设计（实习生）",
       "company": "美凯龙",
       "brand": "美凯龙",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4r47O61AhT7s16JqlEJRYQI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UlC9AKX0r91cG3Rr2LfAGf.png",
       "company_tags": [
         "listed"
       ],
@@ -7065,14 +7013,14 @@
       ],
       "posted_at": "2026-11-24T17:21:00",
       "first_seen_at": "2026-11-24T19:31:16.473889",
-      "last_seen_at": "2026-12-21T20:30:41.212088"
+      "last_seen_at": "2026-12-22T20:36:41.931115"
     },
     {
       "id": 1167918,
       "title": "实习生（职能-人资方向）",
       "company": "顺丰",
       "brand": "顺丰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -7122,14 +7070,14 @@
       ],
       "posted_at": "2026-11-24T15:36:28",
       "first_seen_at": "2026-11-24T19:41:37.801350",
-      "last_seen_at": "2026-12-21T20:35:13.803792"
+      "last_seen_at": "2026-12-22T20:41:07.966387"
     },
     {
       "id": 1169237,
       "title": "27实习转正-体验设计-定制机",
       "company": "学而思",
       "brand": "学而思",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -7178,14 +7126,14 @@
       ],
       "posted_at": "2026-11-24T15:07:17",
       "first_seen_at": "2026-11-24T21:38:04.917266",
-      "last_seen_at": "2026-12-21T21:08:22.316681"
+      "last_seen_at": "2026-12-22T20:59:42.616947"
     },
     {
       "id": 1169157,
       "title": "27实习转正-体验设计-定制机",
       "company": "好未来教育",
       "brand": "好未来教育",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "internet",
         "listed"
@@ -7234,14 +7182,14 @@
       ],
       "posted_at": "2026-11-24T15:07:17",
       "first_seen_at": "2026-11-24T21:32:42.990532",
-      "last_seen_at": "2026-12-21T20:19:02.614194"
+      "last_seen_at": "2026-12-22T20:15:06.046190"
     },
     {
       "id": 1167266,
       "title": "27实习转正-体验设计-定制机",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -7296,7 +7244,7 @@
       "title": "27实习转正-体验设计-定制机",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -7342,14 +7290,14 @@
       ],
       "posted_at": "2026-11-24T15:00:04",
       "first_seen_at": "2026-11-24T19:03:05.482817",
-      "last_seen_at": "2026-12-21T21:10:23.338547"
+      "last_seen_at": "2026-12-22T20:58:42.135616"
     },
     {
       "id": 1169641,
       "title": "实习生-用户体验设计",
       "company": "阅文集团",
       "brand": "阅文集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jAPA1mgkqH1B1gKr120fyL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BLPgz1GsFXV13p6rv2r8g17.png",
       "company_tags": [
         "listed"
       ],
@@ -7403,7 +7351,7 @@
       ],
       "posted_at": "2026-11-24T14:21:24",
       "first_seen_at": "2026-11-24T22:49:10.784464",
-      "last_seen_at": "2026-12-21T22:33:22.757651"
+      "last_seen_at": "2026-12-22T22:32:47.712559"
     },
     {
       "id": 1169205,
@@ -7466,7 +7414,7 @@
       ],
       "posted_at": "2026-11-24T09:15:30.200000",
       "first_seen_at": "2026-11-24T21:35:51.136056",
-      "last_seen_at": "2026-12-21T19:36:20.362140"
+      "last_seen_at": "2026-12-22T19:36:17.406980"
     },
     {
       "id": 1169108,
@@ -7528,14 +7476,14 @@
       ],
       "posted_at": "2026-11-24T06:31:56.150000",
       "first_seen_at": "2026-11-24T21:29:28.594862",
-      "last_seen_at": "2026-12-21T19:02:23.627850"
+      "last_seen_at": "2026-12-22T19:02:29.962098"
     },
     {
       "id": 1169074,
       "title": "在研项目-演出灯光实习生",
       "company": "库洛游戏",
       "brand": "库洛游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48atN51LgNSC1nF92cQ6BLX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vYTec2mGVKP23SFo0AYUM0.png",
       "company_tags": [
         "unicorn"
       ],
@@ -7588,889 +7536,7 @@
       ],
       "posted_at": "2026-11-24T02:57:52.868000",
       "first_seen_at": "2026-11-24T21:27:41.305356",
-      "last_seen_at": "2026-12-21T19:18:12.073022"
-    },
-    {
-      "id": 1164340,
-      "title": "衍生品运营岗实习生",
-      "company": "哔哩哔哩",
-      "brand": "哔哩哔哩",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://jobs.bilibili.com/campus/positions/31483",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "设计师助理",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "工业工程类",
-        "艺术学",
-        "动画"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "工业、动画等设计相关设计专业优先考虑；会手绘，熟悉ACG行业加分，简历请附带作品集或链接。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "PS",
-        "AI",
-        "艺术修养",
-        "审美能力",
-        "设计基础"
-      ],
-      "posted_at": "2026-11-23T19:56:15",
-      "first_seen_at": "2026-11-23T19:27:47.346823",
-      "last_seen_at": "2026-12-21T20:20:23.648980"
-    },
-    {
-      "id": 1164438,
-      "title": "平面设计师（机器人方向）",
-      "company": "vivo",
-      "brand": "vivo",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/BtCIF2BO1hk26SLFEtgFPT.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://hr-campus.vivo.com/intern/detail?jobAdId=d83145aa-9453-42f9-8664-9f6333afaae2",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "平面设计",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "设计学类",
-        "视觉传达设计"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，设计、视觉传达、交互设计等相关专业，具备扎实的平面设计与手绘功底",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "平面设计与手绘功底",
-        "Figma",
-        "Adobe Illustrator",
-        "Photoshop",
-        "InDesign",
-        "版面与插画创作",
-        "跨团队沟通能力",
-        "设计调研或用户研究意识"
-      ],
-      "posted_at": "2026-11-23T17:19:43",
-      "first_seen_at": "2026-11-23T19:33:59.853974",
-      "last_seen_at": "2026-12-21T19:09:44.976616"
-    },
-    {
-      "id": 1168286,
-      "title": "游戏交互/体验设计师",
-      "company": "网易游戏",
-      "brand": "网易游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4909&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "UX/交互设计师",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "交互设计理论与方法",
-        "信息架构",
-        "任务流分析",
-        "高保真原型设计",
-        "解构能力",
-        "逻辑分析能力",
-        "英语或一门外语作为工作语言",
-        "社会学、心理学等跨学科知识"
-      ],
-      "posted_at": "2026-11-23T09:29:20",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168291,
-      "title": "游戏音效设计师",
-      "company": "网易游戏",
-      "brand": "网易游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4864&projectId=104",
-      "status": "open",
-      "cities": [
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "音频专业基础",
-        "基本的声学概念和原理",
-        "各种效果器的原理",
-        "录音基础知识",
-        "拟音基本概念",
-        "专业数字音频工作站(DAW)",
-        "音效插件"
-      ],
-      "posted_at": "2026-11-23T08:50:59",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168292,
-      "title": "游戏角色原画设计师",
-      "company": "网易游戏",
-      "brand": "网易游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4886&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏角色",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Photoshop/Sai/ai 等计算机绘图软件",
-        "多种游戏美术风格",
-        "美术基础",
-        "审美素质",
-        "手绘能力",
-        "造型、色彩、光影、透视、结构和创意能力",
-        "角色设定流程",
-        "AI概念创造和细化的流程"
-      ],
-      "posted_at": "2026-11-23T08:50:55",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168293,
-      "title": "游戏场景原画设计师",
-      "company": "网易游戏",
-      "brand": "网易游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4890&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏场景",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Photoshop/Sai/ai 等计算机绘图软件",
-        "多种游戏美术风格",
-        "美术基础",
-        "审美素质",
-        "手绘能力",
-        "造型",
-        "色彩",
-        "光影",
-        "透视",
-        "结构",
-        "创意能力",
-        "角色设定流程",
-        "AI创作不同风格要求的概念设计"
-      ],
-      "posted_at": "2026-11-23T08:50:49",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168295,
-      "title": "动效设计师VX",
-      "company": "网易游戏",
-      "brand": "网易游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4893&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏UI设计",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "美术基础",
-        "动效设计的相关理论",
-        "动效的节奏感",
-        "设计制作方法",
-        "以用户为中心的设计思路",
-        "逻辑分析能力",
-        "创意表达能力"
-      ],
-      "posted_at": "2026-11-23T08:50:38",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168296,
-      "title": "CG场景概念设计师",
-      "company": "网易互娱",
-      "brand": "网易互娱",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4894&projectId=104",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏场景",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "PS",
-        "市场主流AI工具",
-        "其他辅助工具的使用和基本操作"
-      ],
-      "posted_at": "2026-11-23T08:50:33",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168300,
-      "title": "游戏视觉设计师 GUI",
-      "company": "网易互娱",
-      "brand": "网易互娱",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4900&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏UI设计",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "扎实的美术功底",
-        "视觉设计的相关理论",
-        "手绘造型功底",
-        "设计制作方法",
-        "PS",
-        "Flash",
-        "AI",
-        "以用户为中心的设计思路",
-        "逻辑分析能力",
-        "创意表达能力"
-      ],
-      "posted_at": "2026-11-23T08:50:07",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168302,
-      "title": "游戏动画设计师",
-      "company": "网易互娱",
-      "brand": "网易互娱",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4903&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏动作",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "三维动画制作软件",
-        "绑定",
-        "人类、四足及各种物体的运动规律",
-        "美术功底",
-        "构图",
-        "动作游戏",
-        "游戏动作打击感"
-      ],
-      "posted_at": "2026-11-23T08:49:43",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1163567,
-      "title": "UI与视觉设计实习生 UI & Visual Design Intern",
-      "company": "美团",
-      "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4939759893",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "UI设计师",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Web UI/UX 设计",
-        "信息排版",
-        "交互效果",
-        "Figma",
-        "Auto Layout",
-        "Components",
-        "Variants",
-        "Design System",
-        "组件化方法"
-      ],
-      "posted_at": "2026-11-23T05:57:11",
-      "first_seen_at": "2026-11-23T19:03:08.901310",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
-    },
-    {
-      "id": 1165843,
-      "title": "【2027校招储备】特效实习生",
-      "company": "莉莉丝",
-      "brand": "莉莉丝",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://lilithgames.jobs.feishu.cn/intern/position/7711196483551234331/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏特效",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "戏剧影视美术设计",
-        "游戏艺术设计"
-      ],
-      "graduation_requirement": "【2027校招储备】特效实习生",
-      "major_requirement": "游戏或影视相关专业，美术基础扎实，游戏或影视特效相关学习经历，有实际游戏开发经验尤佳",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "游戏3D特效认知",
-        "美术基础",
-        "色彩感觉",
-        "手绘能力",
-        "特效设计能力",
-        "3Dmax等常用美术软件",
-        "游戏引擎基本认知"
-      ],
-      "posted_at": "2026-11-23T03:02:25.248000",
-      "first_seen_at": "2026-11-23T21:51:03.698488",
-      "last_seen_at": "2026-12-21T19:21:05.535126"
-    },
-    {
-      "id": 1163961,
-      "title": "直播礼物设计实习生",
-      "company": "小红书",
-      "brand": "小红书",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://job.xiaohongshu.com/campus/position/23184",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "3D设计师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "动画",
-        "数字媒体艺术"
-      ],
-      "graduation_requirement": "本科及以上学历在读",
-      "major_requirement": "动画、数字媒体艺术等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "主流大模型AI工具",
-        "AE、PS、Figma等设计工具",
-        "C4D、Blender等三维软件",
-        "良好的视觉审美和扎实的美术基础"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T19:07:42.762995",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
-    },
-    {
-      "id": 1163737,
-      "title": "UI实习生（J107531）",
-      "company": "百度",
-      "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://talent.baidu.com/jobs/detail/INTERN/b94e6bf7-fe1c-4be8-8811-f6c28dc94cdf",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "UI设计师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "艺术学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上相关专业，如视觉设计、交互设计等",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Web coding/UI设计相关工具，如Cloud、Figma等",
-        "AI工作流搭建和使用经验"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T19:03:54.924231",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T19:16:10.830253"
     }
   ]
 }
