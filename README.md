@@ -1,8 +1,8 @@
 # 2027 设计实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的设计方向的实习岗位（含视觉/交互设计、游戏设计、工业及平面设计岗位），兼顾 2026 届春招补录与 2027 届实习，共 **106** 个，每天自动更新。
+最近 30 天企业官网新发布的设计方向的实习岗位（含视觉/交互设计、游戏设计、工业及平面设计岗位），兼顾 2026 届春招补录与 2027 届实习，共 **104** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>106</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&category=%E8%AE%BE%E8%AE%A1&from=github&intent=%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_design_internship">锦鲤求职 · 设计实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>104</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&category=%E8%AE%BE%E8%AE%A1&from=github&intent=%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_design_internship">锦鲤求职 · 设计实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&category=%E8%AE%BE%E8%AE%A1&from=github&intent=%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_design_internship">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [视觉/交互设计](#视觉交互设计)（78）
-- [游戏设计](#游戏设计)（16）
+- [视觉/交互设计](#视觉交互设计)（77）
+- [游戏设计](#游戏设计)（15）
 - [非视觉设计](#非视觉设计)（8）
 - [设计管理](#设计管理)（2）
 - [其他](#其他)（2）
@@ -117,7 +117,6 @@
 | **易点天下** | **[视频实习生(J12353)](https://jinliqiuzhi.com/jobs/1183694.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1)** | 西安 | 2026-11-30 | — |
 | **心动网络** | **[AI 实习生（游戏宣发设计 & AI 产品方向）](https://jinliqiuzhi.com/jobs/1183196.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1)** | 上海 | 2026-11-30 | — |
 | **北京上为咨询** | **[美工设计实习生自招](https://jinliqiuzhi.com/jobs/1180145.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1)** | 北京 | 2026-11-30 | — |
-| **当虹科技** | **[UI设计师(J10765)](https://jinliqiuzhi.com/jobs/1179339.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E8%A7%86%E8%A7%89%2F%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1)** | 杭州 | 2026-11-27 | — |
 
 ## 游戏设计
 
@@ -138,7 +137,6 @@
 | **鹰角网络** | **[怪物原画实习生（明日方舟：终末地）](https://jinliqiuzhi.com/jobs/1192617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1)** | 上海 | 2026-12-04 | — |
 | **点点互动** | **[spine动画设计实习生(J13742)](https://jinliqiuzhi.com/jobs/1186484.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1)** | 北京 | 2026-12-02 | — |
 | **莉莉丝** | **[声音设计实习生](https://jinliqiuzhi.com/jobs/1183117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1)** | 上海 | 2026-11-30 | — |
-| **叠纸游戏** | **[GUI设计实习生（寒假实习）](https://jinliqiuzhi.com/jobs/1182193.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_design_internship&utm_content=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1)** | 上海 | 2026-11-27 | — |
 
 ## 非视觉设计
 
