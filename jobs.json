@@ -1,7 +1,534 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
+    {
+      "id": 1232365,
+      "title": "平面设计实习生-小红书官方设计中心",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/20708",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "平面设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科或硕士在读",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "illustrator",
+        "Photoshop",
+        "审美和视觉表达能力",
+        "多种设计风格"
+      ],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-30T20:56:42.225981",
+      "last_seen_at": "2026-12-30T20:58:07.828226"
+    },
+    {
+      "id": 1232826,
+      "title": "设计实习生(J19371)",
+      "company": "金山云",
+      "brand": "金山云",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NkAgG4D8s7A1dSIDF352VHM.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://jssoft.zhiye.com/intern/detail?jobAdId=3b9cd89d-9858-456b-9e75-696a5fe6f3ce",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "平面设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "平面视觉设计",
+        "视频的剪辑与后期加工",
+        "活动相关视觉设计技能",
+        "PPT制作",
+        "视频加工",
+        "辅助拍摄",
+        "剪辑与后期处理",
+        "主流新媒体平台内容特点",
+        "文案撰写",
+        "内容策划",
+        "Ai辅助视觉设计",
+        "极梦",
+        "ChatGPT",
+        "AIGC工具",
+        "Adobe Photoshop",
+        "figma",
+        "PowerPoint",
+        "ai",
+        "Premiere或剪映",
+        "主流AIGC设计工具"
+      ],
+      "posted_at": "2026-12-30T10:48:32",
+      "first_seen_at": "2026-12-30T21:40:34.981141",
+      "last_seen_at": "2026-12-30T21:41:16.957712"
+    },
+    {
+      "id": 1232820,
+      "title": "雇主品牌设计实习生(J66824)",
+      "company": "蒙牛乳业",
+      "brand": "蒙牛乳业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/27r00e4sV8UX9dG8p1n9415.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://mengniu.zhiye.com/intern/detail?jobAdId=2be619b8-30dc-4b7d-8b5f-564f5187ba95",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "视觉设计师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "设计学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "设计类相关专业，本科及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI、PS等设计软件",
+        "视觉排版功底",
+        "1-3分钟短视频剪辑"
+      ],
+      "posted_at": "2026-12-30T09:58:43",
+      "first_seen_at": "2026-12-30T21:38:24.483218",
+      "last_seen_at": "2026-12-30T21:39:20.048396"
+    },
+    {
+      "id": 1231934,
+      "title": "Business Services and Support - Document Design and Production Services - Intern/Trainee",
+      "company": "普华永道",
+      "brand": "普华永道",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/pwc/140014#/job/fd532d9e-88da-4930-babe-c8969848c8a6",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "设计师助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "大学本科及以上学历，无专业限制。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PowerPoint",
+        "Photoshop",
+        "InDesign"
+      ],
+      "posted_at": "2026-12-30T07:19:07",
+      "first_seen_at": "2026-12-30T20:03:50.226932",
+      "last_seen_at": "2026-12-30T20:06:10.950322"
+    },
+    {
+      "id": 1232377,
+      "title": "UI实习生",
+      "company": "吉利控股集团",
+      "brand": "吉利控股集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ujriL1zTsnw22AOGF1AKfIt.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/e8ef92e8-27a1-436e-87ae-ae90f8c28c34",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "平面设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "广告学",
+        "管理科学与工程类",
+        "市场营销",
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历要求：全日制本科及以上学历，设计、市场营销、广告、管理类相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Photoshop",
+        "Illustrator",
+        "Canva",
+        "审美和版式设计能力",
+        "沟通能力",
+        "Excel（如数据透视表、基础函数）",
+        "物资统计与报表制作"
+      ],
+      "posted_at": "2026-12-30T06:07:05",
+      "first_seen_at": "2026-12-30T20:57:41.098084",
+      "last_seen_at": "2026-12-30T20:59:32.418435"
+    },
+    {
+      "id": 1231707,
+      "title": "C端UI设计实习生",
+      "company": "微派网络",
+      "brand": "微派网络",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3E51MnjAVBs3Cejc93v4cJq.jpg",
+      "company_tags": [],
+      "url": "https://wepie.jobs.feishu.cn/359597/position/7725013347129903379/detail",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏UI设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "设计学类",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "设计相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "界面视觉",
+        "图标与交互元素设计",
+        "多平台设计规范",
+        "手绘基础",
+        "风格延展能力",
+        "视觉审美"
+      ],
+      "posted_at": "2026-12-30T00:44:14.189000",
+      "first_seen_at": "2026-12-30T19:40:08.751557",
+      "last_seen_at": "2026-12-30T19:41:46.517221"
+    },
+    {
+      "id": 1231559,
+      "title": "3D Environment Trainee三维场景培训生",
+      "company": "成都维塔士",
+      "brand": "成都维塔士",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2fmq5IUd8PX2lFQMaYjQ3r.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://fa-exhj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2392",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏场景",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工业设计",
+        "艺术学",
+        "动画",
+        "雕塑",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "艺术类相关院校或专业优先考虑（包括动画，影视动画，数字媒体艺术，游戏美术，工业设计，国画，油画，雕塑，版画，建筑设计，纺织/时装设计等）。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电脑软件",
+        "MAYA或3DS MAX",
+        "Substance Painter",
+        "ZBrush"
+      ],
+      "posted_at": "2026-12-30T00:17:52",
+      "first_seen_at": "2026-12-30T19:25:33.017370",
+      "last_seen_at": "2026-12-30T19:28:12.894254"
+    },
+    {
+      "id": 1232354,
+      "title": "游戏UI拼接实习生",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80707",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "游戏设计",
+      "category_l3": "游戏UI设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "美术学类",
+        "设计学类"
+      ],
+      "graduation_requirement": "计算机、美术、设计等相关专业在读本科生/研究生",
+      "major_requirement": "计算机、美术、设计等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "界面设计",
+        "前端开发"
+      ],
+      "posted_at": "2026-12-29T18:11:27",
+      "first_seen_at": "2026-12-30T20:54:59.703675",
+      "last_seen_at": "2026-12-30T20:57:23.548992"
+    },
+    {
+      "id": 1231663,
+      "title": "平面设计工程师",
+      "company": "海康威视",
+      "brand": "海康威视",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/34blyO3w2UdeZZJQA4kFIDN.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campushr.hikvision.com/JobDetails.html?Zxf=1&batchId=01fca60701c94921a0326f9e2e375d1b&id=79b5963b3982465a92bdc8e1f9fcb830&type=0",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "平面设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "工业设计",
+        "艺术学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，视觉传播、工业设计、平面设计相关专业，英语听说读写流利",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听说读写流利",
+        "Photoshop、Illustrator、Indesign等设计软件",
+        "广告宣传",
+        "市场需求感悟能力"
+      ],
+      "posted_at": "2026-12-29T17:35:52",
+      "first_seen_at": "2026-12-30T19:36:56.376258",
+      "last_seen_at": "2026-12-30T19:38:08.874116"
+    },
     {
       "id": 1230782,
       "title": "SDC Intern",
@@ -57,7 +584,7 @@
       ],
       "posted_at": "2026-12-29T06:04:06",
       "first_seen_at": "2026-12-29T21:26:35.126017",
-      "last_seen_at": "2026-12-29T21:27:54.277961"
+      "last_seen_at": "2026-12-30T21:22:31.452805"
     },
     {
       "id": 1229241,
@@ -120,7 +647,7 @@
       ],
       "posted_at": "2026-12-28T22:14:01.178000",
       "first_seen_at": "2026-12-29T19:06:07.766716",
-      "last_seen_at": "2026-12-29T19:07:29.510702"
+      "last_seen_at": "2026-12-30T19:06:03.503182"
     },
     {
       "id": 1230616,
@@ -183,7 +710,7 @@
       ],
       "posted_at": "2026-12-28T18:05:22",
       "first_seen_at": "2026-12-29T21:03:17.293160",
-      "last_seen_at": "2026-12-29T21:04:54.340099"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1230161,
@@ -241,7 +768,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T20:24:58.770703",
-      "last_seen_at": "2026-12-29T20:27:12.803141"
+      "last_seen_at": "2026-12-30T20:08:22.470652"
     },
     {
       "id": 1229769,
@@ -299,7 +826,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:32:54.832443",
-      "last_seen_at": "2026-12-29T19:34:22.142231"
+      "last_seen_at": "2026-12-30T19:17:07.000655"
     },
     {
       "id": 1227603,
@@ -363,7 +890,7 @@
       ],
       "posted_at": "2026-12-28T01:30:40.938000",
       "first_seen_at": "2026-12-28T19:21:39.055812",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1228258,
@@ -422,7 +949,7 @@
       ],
       "posted_at": "2026-12-27T18:57:00",
       "first_seen_at": "2026-12-28T20:35:17.071502",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1228940,
@@ -476,7 +1003,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T21:16:25.466191",
-      "last_seen_at": "2026-12-29T21:20:23.678171"
+      "last_seen_at": "2026-12-30T21:02:48.171381"
     },
     {
       "id": 1228619,
@@ -540,7 +1067,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:58:36.149212",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1228432,
@@ -596,7 +1123,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:46:43.396479",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1225449,
@@ -656,7 +1183,7 @@
       ],
       "posted_at": "2026-12-25T08:51:32",
       "first_seen_at": "2026-12-25T19:09:56.617096",
-      "last_seen_at": "2026-12-29T19:10:57.773999"
+      "last_seen_at": "2026-12-30T19:11:34.101033"
     },
     {
       "id": 1226189,
@@ -707,7 +1234,7 @@
       ],
       "posted_at": "2026-12-25T03:31:15",
       "first_seen_at": "2026-12-25T20:40:42.190119",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1226298,
@@ -764,7 +1291,7 @@
       ],
       "posted_at": "2026-12-25T01:57:40",
       "first_seen_at": "2026-12-25T20:48:35.618412",
-      "last_seen_at": "2026-12-29T20:58:34.331080"
+      "last_seen_at": "2026-12-30T20:44:52.697069"
     },
     {
       "id": 1226299,
@@ -820,7 +1347,7 @@
       ],
       "posted_at": "2026-12-25T01:23:26",
       "first_seen_at": "2026-12-25T20:48:35.618412",
-      "last_seen_at": "2026-12-29T20:58:34.331080"
+      "last_seen_at": "2026-12-30T20:44:52.697069"
     },
     {
       "id": 1224490,
@@ -877,7 +1404,7 @@
       ],
       "posted_at": "2026-12-24T07:57:10",
       "first_seen_at": "2026-12-24T20:36:26.215268",
-      "last_seen_at": "2026-12-29T20:30:08.199342"
+      "last_seen_at": "2026-12-30T20:27:57.072360"
     },
     {
       "id": 1224513,
@@ -938,7 +1465,7 @@
       ],
       "posted_at": "2026-12-24T02:20:33",
       "first_seen_at": "2026-12-24T20:39:01.987729",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1224912,
@@ -984,7 +1511,7 @@
       ],
       "posted_at": "2026-12-24T01:30:56",
       "first_seen_at": "2026-12-24T21:03:02.708762",
-      "last_seen_at": "2026-12-29T21:09:11.660994"
+      "last_seen_at": "2026-12-30T21:07:00.298902"
     },
     {
       "id": 1225214,
@@ -1034,7 +1561,7 @@
       "skills": [],
       "posted_at": "2026-12-24T01:11:02",
       "first_seen_at": "2026-12-24T22:42:28.126533",
-      "last_seen_at": "2026-12-29T22:46:28.386590"
+      "last_seen_at": "2026-12-30T22:42:22.907854"
     },
     {
       "id": 1224519,
@@ -1094,7 +1621,7 @@
       ],
       "posted_at": "2026-12-24T00:02:14",
       "first_seen_at": "2026-12-24T20:39:01.987729",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1223603,
@@ -1155,7 +1682,7 @@
       ],
       "posted_at": "2026-12-23T20:07:45.804000",
       "first_seen_at": "2026-12-24T19:04:43.068304",
-      "last_seen_at": "2026-12-29T19:06:07.766716"
+      "last_seen_at": "2026-12-30T19:06:03.503182"
     },
     {
       "id": 1223604,
@@ -1219,7 +1746,7 @@
       ],
       "posted_at": "2026-12-23T20:06:09.933000",
       "first_seen_at": "2026-12-24T19:04:43.068304",
-      "last_seen_at": "2026-12-29T19:06:07.766716"
+      "last_seen_at": "2026-12-30T19:06:03.503182"
     },
     {
       "id": 1222393,
@@ -1281,7 +1808,7 @@
       ],
       "posted_at": "2026-12-23T12:24:57",
       "first_seen_at": "2026-12-23T20:01:01.116148",
-      "last_seen_at": "2026-12-29T20:30:57.543527"
+      "last_seen_at": "2026-12-30T20:12:25.850735"
     },
     {
       "id": 1222406,
@@ -1341,65 +1868,7 @@
       ],
       "posted_at": "2026-12-23T03:55:55",
       "first_seen_at": "2026-12-23T20:01:20.259029",
-      "last_seen_at": "2026-12-29T19:33:24.859854"
-    },
-    {
-      "id": 1222873,
-      "title": "游戏体验设计实习生（第五人格）",
-      "company": "网易",
-      "brand": "网易",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80627",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "UX/交互设计师",
-      "education_min": "none",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Figma",
-        "组件、自动布局、变体及变量等高阶功能",
-        "搭建与维护复杂的组件库",
-        "交互设计基础",
-        "交互设计方法论、流程及多平台设计规范",
-        "信息可视化表达能力",
-        "梳理复杂逻辑并撰写详细、严谨的交互流程文档"
-      ],
-      "posted_at": "2026-12-23T00:49:45",
-      "first_seen_at": "2026-12-23T20:49:05.492863",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T19:27:24.719955"
     },
     {
       "id": 1219601,
@@ -1457,7 +1926,7 @@
       ],
       "posted_at": "2026-12-22T08:11:35",
       "first_seen_at": "2026-12-22T19:04:05.878603",
-      "last_seen_at": "2026-12-29T19:07:41.318746"
+      "last_seen_at": "2026-12-30T19:03:45.481135"
     },
     {
       "id": 1219812,
@@ -1518,7 +1987,7 @@
       ],
       "posted_at": "2026-12-22T02:57:16.788000",
       "first_seen_at": "2026-12-22T19:12:42.090862",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1220642,
@@ -1579,7 +2048,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:21:01.748749",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1217932,
@@ -1626,7 +2095,7 @@
       ],
       "posted_at": "2026-12-21T07:33:54",
       "first_seen_at": "2026-12-21T19:33:59.333887",
-      "last_seen_at": "2026-12-29T19:39:41.808193"
+      "last_seen_at": "2026-12-30T19:41:09.037327"
     },
     {
       "id": 1218511,
@@ -1692,7 +2161,7 @@
       ],
       "posted_at": "2026-12-21T03:32:48",
       "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1218986,
@@ -1745,7 +2214,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1218793,
@@ -1803,7 +2272,7 @@
       ],
       "posted_at": "2026-12-20T22:12:36.084000",
       "first_seen_at": "2026-12-21T20:53:00.858419",
-      "last_seen_at": "2026-12-29T21:12:24.772103"
+      "last_seen_at": "2026-12-30T21:06:46.102615"
     },
     {
       "id": 1216080,
@@ -1872,7 +2341,7 @@
       ],
       "posted_at": "2026-12-18T13:05:19",
       "first_seen_at": "2026-12-18T20:36:41.930903",
-      "last_seen_at": "2026-12-29T21:04:58.322552"
+      "last_seen_at": "2026-12-30T21:12:45.732641"
     },
     {
       "id": 1215927,
@@ -1925,7 +2394,7 @@
       ],
       "posted_at": "2026-12-18T13:05:19",
       "first_seen_at": "2026-12-18T20:12:43.892740",
-      "last_seen_at": "2026-12-29T20:00:16.572533"
+      "last_seen_at": "2026-12-30T20:00:24.256875"
     },
     {
       "id": 1216349,
@@ -1990,7 +2459,7 @@
       ],
       "posted_at": "2026-12-18T02:47:31",
       "first_seen_at": "2026-12-18T21:00:23.718690",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1214259,
@@ -2049,7 +2518,7 @@
       ],
       "posted_at": "2026-12-17T09:23:51",
       "first_seen_at": "2026-12-17T19:59:44.449066",
-      "last_seen_at": "2026-12-29T20:13:17.583174"
+      "last_seen_at": "2026-12-30T20:12:54.052900"
     },
     {
       "id": 1214798,
@@ -2111,7 +2580,7 @@
       ],
       "posted_at": "2026-12-17T07:34:06",
       "first_seen_at": "2026-12-17T21:07:26.543413",
-      "last_seen_at": "2026-12-29T21:19:15.116592"
+      "last_seen_at": "2026-12-30T21:15:15.496631"
     },
     {
       "id": 1213427,
@@ -2172,7 +2641,7 @@
       ],
       "posted_at": "2026-12-17T03:42:39",
       "first_seen_at": "2026-12-17T19:15:36.265134",
-      "last_seen_at": "2026-12-29T19:14:12.436369"
+      "last_seen_at": "2026-12-30T19:17:19.914494"
     },
     {
       "id": 1214201,
@@ -2242,7 +2711,7 @@
       ],
       "posted_at": "2026-12-17T02:58:59",
       "first_seen_at": "2026-12-17T19:50:37.005542",
-      "last_seen_at": "2026-12-29T19:56:47.983183"
+      "last_seen_at": "2026-12-30T19:47:23.768772"
     },
     {
       "id": 1214679,
@@ -2299,7 +2768,7 @@
       ],
       "posted_at": "2026-12-17T02:21:54",
       "first_seen_at": "2026-12-17T20:54:21.921653",
-      "last_seen_at": "2026-12-29T20:30:08.199342"
+      "last_seen_at": "2026-12-30T20:27:57.072360"
     },
     {
       "id": 1213330,
@@ -2358,7 +2827,7 @@
       ],
       "posted_at": "2026-12-17T00:10:01.117000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-29T20:19:22.626086"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1214693,
@@ -2417,7 +2886,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:55:06.774437",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1212396,
@@ -2478,7 +2947,7 @@
       ],
       "posted_at": "2026-12-16T14:50:11",
       "first_seen_at": "2026-12-16T20:46:21.394623",
-      "last_seen_at": "2026-12-29T20:38:30.145887"
+      "last_seen_at": "2026-12-30T20:35:33.477368"
     },
     {
       "id": 1212397,
@@ -2535,7 +3004,7 @@
       ],
       "posted_at": "2026-12-16T14:40:23",
       "first_seen_at": "2026-12-16T20:46:21.394623",
-      "last_seen_at": "2026-12-29T20:38:30.145887"
+      "last_seen_at": "2026-12-30T20:35:33.477368"
     },
     {
       "id": 1211860,
@@ -2588,7 +3057,7 @@
       ],
       "posted_at": "2026-12-16T09:18:16",
       "first_seen_at": "2026-12-16T20:03:27.417661",
-      "last_seen_at": "2026-12-29T20:02:04.802256"
+      "last_seen_at": "2026-12-30T20:03:50.226932"
     },
     {
       "id": 1212333,
@@ -2639,7 +3108,7 @@
       ],
       "posted_at": "2026-12-16T08:34:22",
       "first_seen_at": "2026-12-16T20:40:21.089159",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1210575,
@@ -2694,7 +3163,7 @@
       ],
       "posted_at": "2026-12-15T07:26:07",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-29T20:54:34.735066"
+      "last_seen_at": "2026-12-30T20:53:04.156845"
     },
     {
       "id": 1210891,
@@ -2753,7 +3222,7 @@
       ],
       "posted_at": "2026-12-15T07:23:35",
       "first_seen_at": "2026-12-15T22:16:34.239379",
-      "last_seen_at": "2026-12-29T22:34:37.833689"
+      "last_seen_at": "2026-12-30T22:28:43.712143"
     },
     {
       "id": 1210576,
@@ -2819,7 +3288,7 @@
       ],
       "posted_at": "2026-12-15T07:23:35",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-29T20:54:34.735066"
+      "last_seen_at": "2026-12-30T20:53:04.156845"
     },
     {
       "id": 1210577,
@@ -2877,7 +3346,7 @@
       ],
       "posted_at": "2026-12-15T07:20:49",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-29T20:54:34.735066"
+      "last_seen_at": "2026-12-30T20:53:04.156845"
     },
     {
       "id": 1210578,
@@ -2933,7 +3402,7 @@
       ],
       "posted_at": "2026-12-15T07:16:53",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-29T20:54:34.735066"
+      "last_seen_at": "2026-12-30T20:53:04.156845"
     },
     {
       "id": 1210580,
@@ -2991,7 +3460,7 @@
       ],
       "posted_at": "2026-12-15T07:10:09",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-29T20:54:34.735066"
+      "last_seen_at": "2026-12-30T20:53:04.156845"
     },
     {
       "id": 1209010,
@@ -3054,7 +3523,7 @@
       ],
       "posted_at": "2026-12-15T04:46:01.788000",
       "first_seen_at": "2026-12-15T19:21:09.501793",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1209713,
@@ -3113,7 +3582,7 @@
       ],
       "posted_at": "2026-12-15T02:05:06",
       "first_seen_at": "2026-12-15T20:08:22.810240",
-      "last_seen_at": "2026-12-29T20:38:23.148666"
+      "last_seen_at": "2026-12-30T20:16:22.069101"
     },
     {
       "id": 1209336,
@@ -3177,7 +3646,7 @@
       ],
       "posted_at": "2026-12-15T01:28:32.052000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-29T19:29:54.904189"
+      "last_seen_at": "2026-12-30T19:27:55.749873"
     },
     {
       "id": 1209105,
@@ -3241,7 +3710,7 @@
       ],
       "posted_at": "2026-12-15T01:28:32.052000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-29T19:28:59.342987"
+      "last_seen_at": "2026-12-30T19:27:02.560925"
     },
     {
       "id": 1209486,
@@ -3300,7 +3769,7 @@
       ],
       "posted_at": "2026-12-14T19:13:10.883000",
       "first_seen_at": "2026-12-15T19:36:00.779996",
-      "last_seen_at": "2026-12-29T19:39:56.772273"
+      "last_seen_at": "2026-12-30T19:39:46.660817"
     },
     {
       "id": 1210198,
@@ -3364,7 +3833,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:49:15.301342",
-      "last_seen_at": "2026-12-29T21:04:41.169082"
+      "last_seen_at": "2026-12-30T20:13:18.264416"
     },
     {
       "id": 1207529,
@@ -3418,7 +3887,7 @@
       ],
       "posted_at": "2026-12-14T10:43:44",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-29T20:58:38.075917"
+      "last_seen_at": "2026-12-30T20:57:41.098084"
     },
     {
       "id": 1206891,
@@ -3475,7 +3944,7 @@
       ],
       "posted_at": "2026-12-14T10:43:44",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-29T19:13:15.230724"
+      "last_seen_at": "2026-12-30T19:15:13.773551"
     },
     {
       "id": 1207534,
@@ -3522,7 +3991,7 @@
       "skills": [],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-29T20:58:38.075917"
+      "last_seen_at": "2026-12-30T20:57:41.098084"
     },
     {
       "id": 1207531,
@@ -3581,7 +4050,7 @@
       ],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-29T20:58:38.075917"
+      "last_seen_at": "2026-12-30T20:57:41.098084"
     },
     {
       "id": 1206896,
@@ -3630,7 +4099,7 @@
       "skills": [],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-29T19:13:15.230724"
+      "last_seen_at": "2026-12-30T19:15:13.773551"
     },
     {
       "id": 1206893,
@@ -3691,7 +4160,7 @@
       ],
       "posted_at": "2026-12-14T10:43:11",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-29T19:13:15.230724"
+      "last_seen_at": "2026-12-30T19:15:13.773551"
     },
     {
       "id": 1208034,
@@ -3766,7 +4235,7 @@
       ],
       "posted_at": "2026-12-14T06:22:46",
       "first_seen_at": "2026-12-14T21:19:32.754689",
-      "last_seen_at": "2026-12-29T21:40:53.666122"
+      "last_seen_at": "2026-12-30T21:27:11.218853"
     },
     {
       "id": 1206931,
@@ -3827,7 +4296,7 @@
       ],
       "posted_at": "2026-12-14T01:30:55.535000",
       "first_seen_at": "2026-12-14T19:30:59.102219",
-      "last_seen_at": "2026-12-29T19:51:01.808009"
+      "last_seen_at": "2026-12-30T19:43:04.387454"
     },
     {
       "id": 1206932,
@@ -3894,7 +4363,7 @@
       ],
       "posted_at": "2026-12-14T01:27:22.215000",
       "first_seen_at": "2026-12-14T19:30:59.102219",
-      "last_seen_at": "2026-12-29T19:51:01.808009"
+      "last_seen_at": "2026-12-30T19:43:04.387454"
     },
     {
       "id": 1207263,
@@ -3949,11 +4418,11 @@
       ],
       "posted_at": "2026-12-14T00:51:13",
       "first_seen_at": "2026-12-14T20:07:13.714124",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1204466,
-      "title": "日常实习-游戏UE策划实习生",
+      "title": "日常实习-游戏UE设计实习生",
       "company": "FunPlus",
       "brand": "FunPlus",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3u0IF22BACV4vTPup18aJuE.png",
@@ -3978,7 +4447,7 @@
         "视觉传达设计"
       ],
       "graduation_requirement": "本科及以上在读",
-      "major_requirement": "本科及以上在读，交互设计、工业设计、数字媒体、视觉传达、计算机等相关专业优先;",
+      "major_requirement": "交互设计、工业设计、数字媒体、视觉传达、计算机等相关专业优先",
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -3990,16 +4459,18 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "Figma",
-        "Axure",
-        "Photoshop",
-        "流程图、线框图与标注",
+        "Figma、Axure、Photoshop中至少两种",
+        "流程图",
+        "线框图",
+        "标注",
         "Unity",
-        "UGUI、Anchor、九宫格缩放"
+        "UGUI",
+        "Anchor",
+        "九宫格缩放"
       ],
       "posted_at": "2026-12-11T09:40:51",
       "first_seen_at": "2026-12-11T19:46:36.316104",
-      "last_seen_at": "2026-12-29T19:25:01.874479"
+      "last_seen_at": "2026-12-30T20:38:54.505072"
     },
     {
       "id": 1205004,
@@ -4046,7 +4517,7 @@
       ],
       "posted_at": "2026-12-11T03:45:41",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1204537,
@@ -4109,7 +4580,64 @@
       ],
       "posted_at": "2026-12-11T02:52:45",
       "first_seen_at": "2026-12-11T19:52:52.162600",
-      "last_seen_at": "2026-12-29T19:30:52.284969"
+      "last_seen_at": "2026-12-30T20:51:04.335690"
+    },
+    {
+      "id": 1232156,
+      "title": "AI 买量视频设计实习生",
+      "company": "贪玩",
+      "brand": "贪玩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/xPRKC2QokON39kbpn48xNBv.jpg",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/tanwanhr/166212#/job/ab80f17d-ebdb-4996-b21e-1cda5ba0cbb5",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "设计",
+      "subcategory": "视觉/交互设计",
+      "category_l3": "动画设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "广告学",
+        "广播电视编导",
+        "动画",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "本科及以上在校生（大三、大四或 27/28 届优先），数字媒体、动画、视觉传达、编导、广告等相关专业优先；",
+      "major_requirement": "数字媒体、动画、视觉传达、编导、广告等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "至少 2 款主流 AI 图像/视频工具（如 即梦、可灵、海螺、Vidu、Runway、Midjourney、Stable Diffusion / ComfyUI 等）",
+        "提示词（Prompt）调优",
+        "画面一致性、动态可控性",
+        "剪映 / PR / AE / PS 等基础后期软件",
+        "剪辑调色与成片输出"
+      ],
+      "posted_at": "2026-12-11T02:51:36",
+      "first_seen_at": "2026-12-30T20:34:06.679252",
+      "last_seen_at": "2026-12-30T20:36:05.441980"
     },
     {
       "id": 1203969,
@@ -4169,7 +4697,7 @@
       ],
       "posted_at": "2026-12-10T22:55:58.950000",
       "first_seen_at": "2026-12-11T19:04:10.688174",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1206554,
@@ -4228,7 +4756,7 @@
       ],
       "posted_at": "2026-12-10T20:23:12.976000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1202759,
@@ -4289,7 +4817,7 @@
       ],
       "posted_at": "2026-12-10T08:43:55.970707",
       "first_seen_at": "2026-12-10T21:06:57.882951",
-      "last_seen_at": "2026-12-29T21:04:24.402330"
+      "last_seen_at": "2026-12-30T21:01:15.803144"
     },
     {
       "id": 1201832,
@@ -4348,7 +4876,7 @@
       ],
       "posted_at": "2026-12-10T03:32:05.407000",
       "first_seen_at": "2026-12-10T19:22:53.461304",
-      "last_seen_at": "2026-12-29T19:51:01.808009"
+      "last_seen_at": "2026-12-30T19:43:04.387454"
     },
     {
       "id": 1201833,
@@ -4399,7 +4927,7 @@
       ],
       "posted_at": "2026-12-10T03:29:04.689000",
       "first_seen_at": "2026-12-10T19:22:53.461304",
-      "last_seen_at": "2026-12-29T19:51:01.808009"
+      "last_seen_at": "2026-12-30T19:43:04.387454"
     },
     {
       "id": 1203511,
@@ -4456,7 +4984,7 @@
       ],
       "posted_at": "2026-12-10T02:34:37",
       "first_seen_at": "2026-12-11T10:04:04.215487",
-      "last_seen_at": "2026-12-29T22:34:24.898974"
+      "last_seen_at": "2026-12-30T22:26:30.628838"
     },
     {
       "id": 1202496,
@@ -4524,7 +5052,7 @@
       ],
       "posted_at": "2026-12-10T01:16:54",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1201617,
@@ -4582,7 +5110,7 @@
       ],
       "posted_at": "2026-12-10T00:23:27.741000",
       "first_seen_at": "2026-12-10T19:04:28.563397",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1201630,
@@ -4646,7 +5174,7 @@
       ],
       "posted_at": "2026-12-09T19:02:34.088000",
       "first_seen_at": "2026-12-10T19:04:28.563397",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1209341,
@@ -4708,7 +5236,7 @@
       ],
       "posted_at": "2026-12-09T18:23:28.092000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-29T19:29:54.904189"
+      "last_seen_at": "2026-12-30T19:27:55.749873"
     },
     {
       "id": 1209113,
@@ -4767,7 +5295,7 @@
       ],
       "posted_at": "2026-12-09T18:23:28.092000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-29T19:28:59.342987"
+      "last_seen_at": "2026-12-30T19:27:02.560925"
     },
     {
       "id": 1201139,
@@ -4824,7 +5352,7 @@
       ],
       "posted_at": "2026-12-09T03:05:14",
       "first_seen_at": "2026-12-09T21:28:50.967983",
-      "last_seen_at": "2026-12-29T20:58:34.331080"
+      "last_seen_at": "2026-12-30T20:44:52.697069"
     },
     {
       "id": 1198572,
@@ -4883,7 +5411,7 @@
       ],
       "posted_at": "2026-12-08T09:14:53",
       "first_seen_at": "2026-12-08T21:10:59.308883",
-      "last_seen_at": "2026-12-29T21:19:15.116592"
+      "last_seen_at": "2026-12-30T21:15:15.496631"
     },
     {
       "id": 1196611,
@@ -4939,7 +5467,7 @@
       ],
       "posted_at": "2026-12-08T04:03:46",
       "first_seen_at": "2026-12-08T19:13:52.610376",
-      "last_seen_at": "2026-12-29T20:46:23.921392"
+      "last_seen_at": "2026-12-30T20:26:49.957655"
     },
     {
       "id": 1197014,
@@ -5004,7 +5532,7 @@
       ],
       "posted_at": "2026-12-07T18:32:44.853000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1194631,
@@ -5064,7 +5592,7 @@
       ],
       "posted_at": "2026-12-07T09:27:52",
       "first_seen_at": "2026-12-07T19:26:09.773744",
-      "last_seen_at": "2026-12-29T22:09:28.666888"
+      "last_seen_at": "2026-12-30T21:58:21.589172"
     },
     {
       "id": 1194825,
@@ -5122,7 +5650,7 @@
       ],
       "posted_at": "2026-12-07T01:10:03.480000",
       "first_seen_at": "2026-12-07T19:31:52.419995",
-      "last_seen_at": "2026-12-29T19:27:06.147055"
+      "last_seen_at": "2026-12-30T19:25:09.856210"
     },
     {
       "id": 1194743,
@@ -5188,7 +5716,7 @@
       ],
       "posted_at": "2026-12-06T18:43:23.727000",
       "first_seen_at": "2026-12-07T19:29:24.385280",
-      "last_seen_at": "2026-12-29T19:25:06.987342"
+      "last_seen_at": "2026-12-30T19:23:50.754961"
     },
     {
       "id": 1192617,
@@ -5245,7 +5773,7 @@
       ],
       "posted_at": "2026-12-04T06:33:25",
       "first_seen_at": "2026-12-04T20:19:40.518042",
-      "last_seen_at": "2026-12-29T19:50:00.603366"
+      "last_seen_at": "2026-12-30T19:52:01.909867"
     },
     {
       "id": 1193361,
@@ -5364,7 +5892,7 @@
       ],
       "posted_at": "2026-12-03T04:09:37",
       "first_seen_at": "2026-12-03T18:43:02.105825",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1191488,
@@ -5421,7 +5949,7 @@
       ],
       "posted_at": "2026-12-03T03:19:35",
       "first_seen_at": "2026-12-03T19:56:43.918044",
-      "last_seen_at": "2026-12-29T22:28:29.218578"
+      "last_seen_at": "2026-12-30T22:23:09.818567"
     },
     {
       "id": 1189730,
@@ -5530,7 +6058,7 @@
       ],
       "posted_at": "2026-12-03T01:22:49.704912",
       "first_seen_at": "2026-12-03T18:44:47.256597",
-      "last_seen_at": "2026-12-29T22:06:56.697879"
+      "last_seen_at": "2026-12-30T21:56:27.683259"
     },
     {
       "id": 1187415,
@@ -5602,7 +6130,7 @@
       ],
       "posted_at": "2026-12-03T01:19:36",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-29T21:06:23.421372"
+      "last_seen_at": "2026-12-30T20:55:17.428141"
     },
     {
       "id": 1187417,
@@ -5658,7 +6186,7 @@
       ],
       "posted_at": "2026-12-03T01:19:13",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-29T21:06:23.421372"
+      "last_seen_at": "2026-12-30T20:55:17.428141"
     },
     {
       "id": 1187423,
@@ -5733,7 +6261,7 @@
       ],
       "posted_at": "2026-12-03T00:47:18",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-29T21:06:23.421372"
+      "last_seen_at": "2026-12-30T20:55:17.428141"
     },
     {
       "id": 1187426,
@@ -5797,7 +6325,7 @@
       ],
       "posted_at": "2026-12-03T00:43:03",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-29T21:06:23.421372"
+      "last_seen_at": "2026-12-30T20:55:17.428141"
     },
     {
       "id": 1189211,
@@ -5858,7 +6386,7 @@
       ],
       "posted_at": "2026-12-02T22:32:13",
       "first_seen_at": "2026-12-03T18:07:54.050880",
-      "last_seen_at": "2026-12-29T19:30:52.284969"
+      "last_seen_at": "2026-12-30T20:51:04.335690"
     },
     {
       "id": 1186484,
@@ -5913,7 +6441,7 @@
       ],
       "posted_at": "2026-12-02T11:29:11",
       "first_seen_at": "2026-12-03T16:49:35.038737",
-      "last_seen_at": "2026-12-29T20:16:15.461723"
+      "last_seen_at": "2026-12-30T20:07:24.441701"
     },
     {
       "id": 1190274,
@@ -5965,296 +6493,7 @@
       ],
       "posted_at": "2026-12-02T02:21:29",
       "first_seen_at": "2026-12-03T18:45:48.742270",
-      "last_seen_at": "2026-12-29T20:45:40.462177"
-    },
-    {
-      "id": 1185434,
-      "title": "在研项目-3D特效实习生",
-      "company": "库洛游戏",
-      "brand": "库洛游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vYTec2mGVKP23SFo0AYUM0.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://kurogame.jobs.feishu.cn/campus/position/7714594252370905354/detail",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "游戏设计",
-      "category_l3": "游戏特效",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "艺术学",
-        "动画",
-        "美术学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "美术、动画、游戏设计、数字媒体等相关专业优先，热爱游戏特效和视觉表现。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "不要求商业项目或正式项目经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "美术基础",
-        "审美能力",
-        "造型、色彩、光影、节奏、层次和视觉重点",
-        "UE",
-        "Niagara",
-        "材质",
-        "序列帧",
-        "PS",
-        "AE",
-        "Blender",
-        "Maya"
-      ],
-      "posted_at": "2026-12-01T22:50:33.999000",
-      "first_seen_at": "2026-12-03T16:23:53.109196",
-      "last_seen_at": "2026-12-29T19:20:25.817887"
-    },
-    {
-      "id": 1189443,
-      "title": "视觉设计实习生-小红书官方设计中心",
-      "company": "小红书",
-      "brand": "小红书",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://job.xiaohongshu.com/campus/position/23280",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "视觉设计师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科或硕士在读",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "illustrator",
-        "Photoshop",
-        "设计软件",
-        "审美和视觉表达能力"
-      ],
-      "posted_at": "2026-12-01T16:00:00",
-      "first_seen_at": "2026-12-03T18:13:51.769143",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
-    },
-    {
-      "id": 1191583,
-      "title": "实习生-衍生品原画师",
-      "company": "阅文集团",
-      "brand": "阅文集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BLPgz1GsFXV13p6rv2r8g17.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://yuewen.zhiye.com/intern/detail?jobAdId=53455fa7-ed90-48bf-866f-969c3ba51922",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "原画师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "艺术学",
-        "美术学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "良好的审美能力和出色的美术专业基础，工业/平面设计等相关美术专业本科或以上。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "审美能力",
-        "美术专业基础",
-        "原画创作",
-        "二次元衍生品周边主流的美术原画风格",
-        "多项目并行支持能力",
-        "外包管理能力"
-      ],
-      "posted_at": "2026-12-01T06:30:51",
-      "first_seen_at": "2026-12-03T20:08:25.744157",
-      "last_seen_at": "2026-12-29T22:34:24.898974"
-    },
-    {
-      "id": 1186432,
-      "title": "【短期实习】平面设计助理-上海",
-      "company": "中青博联整合营销顾问股份有限公司",
-      "brand": "中青博联整合营销顾问",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229475876243247098",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "设计师助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "设计学类"
-      ],
-      "graduation_requirement": "在校生",
-      "major_requirement": "设计类相关专业，本科及以上学历，熟练使用平面设计软件Ai、PS等；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 130,
-      "salary_max": 180,
-      "skills": [
-        "平面设计软件Ai、PS等",
-        "平面类制作流程及材料工艺",
-        "跟进平面类制作物流程能力"
-      ],
-      "posted_at": "2026-12-01T00:00:00",
-      "first_seen_at": "2026-12-03T16:47:45.980463",
-      "last_seen_at": "2026-12-29T19:37:17.276990"
-    },
-    {
-      "id": 1185806,
-      "title": "【短期实习】平面设计助理-上海",
-      "company": "中青博联整合营销顾问股份有限公司",
-      "brand": "中青博联整合营销顾问",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229475876243247098",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "设计",
-      "subcategory": "视觉/交互设计",
-      "category_l3": "平面设计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "设计学类"
-      ],
-      "graduation_requirement": "在校生",
-      "major_requirement": "设计类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 130,
-      "salary_max": 180,
-      "skills": [
-        "平面设计软件Ai、PS等",
-        "平面类制作流程及材料工艺",
-        "跟进平面类制作物流程能力"
-      ],
-      "posted_at": "2026-12-01T00:00:00",
-      "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T20:45:54.711005"
     }
   ]
 }
